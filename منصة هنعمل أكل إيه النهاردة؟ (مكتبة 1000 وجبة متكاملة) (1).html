@@ -1,0 +1,3076 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هنعمل أكل إيه النهاردة؟ | مكتبة 1,000 وجبة وسفرة متكاملة</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo & Tajawal -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        tajawal: ['Tajawal', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#F8F3E8',
+                            200: '#EFE5D1',
+                            300: '#E2D0B1',
+                        },
+                        terracotta: {
+                            400: '#D97757',
+                            500: '#C85A32',
+                            600: '#A84420',
+                            700: '#873316',
+                        },
+                        olive: {
+                            50: '#F4F7F2',
+                            100: '#E3EBE0',
+                            500: '#556B2F',
+                            600: '#435624',
+                            700: '#33421B',
+                        },
+                        saffron: {
+                            400: '#F4B942',
+                            500: '#E09F1F',
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #FDFBF7;
+            color: #2D241E;
+            overflow-x: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .hero-pattern {
+            background-color: #F8F3E8;
+            background-image: radial-gradient(#C85A32 0.75px, transparent 0.75px), radial-gradient(#556B2F 0.75px, #F8F3E8 0.75px);
+            background-size: 32px 32px;
+            background-position: 0 0, 16px 16px;
+        }
+
+        /* Warm Dark Mode Overrides */
+        body.dark-mode {
+            background-color: #161210;
+            color: #F5EFE6;
+        }
+        body.dark-mode .hero-pattern {
+            background-color: #1E1815;
+            background-image: radial-gradient(#D97757 0.75px, transparent 0.75px), radial-gradient(#8FA858 0.75px, #1E1815 0.75px);
+        }
+        body.dark-mode header,
+        body.dark-mode .bg-white,
+        body.dark-mode .bg-cream-50,
+        body.dark-mode .bg-cream-50\/70,
+        body.dark-mode .bg-cream-50\/80,
+        body.dark-mode .bg-cream-50\/95 {
+            background-color: #211B18 !important;
+            color: #F5EFE6 !important;
+            border-color: #362C26 !important;
+        }
+        body.dark-mode .bg-cream-100,
+        body.dark-mode .bg-stone-100 {
+            background-color: #2B231F !important;
+            color: #EADFD0 !important;
+            border-color: #3D322C !important;
+        }
+        body.dark-mode .text-stone-900,
+        body.dark-mode .text-stone-800,
+        body.dark-mode .text-stone-700 {
+            color: #F5EFE6 !important;
+        }
+        body.dark-mode .text-stone-600,
+        body.dark-mode .text-stone-500,
+        body.dark-mode .text-stone-400 {
+            color: #C4B5A5 !important;
+        }
+        body.dark-mode .bg-olive-50 {
+            background-color: #1D2618 !important;
+            border-color: #334529 !important;
+        }
+        body.dark-mode .text-olive-700,
+        body.dark-mode .text-olive-800,
+        body.dark-mode .text-olive-900 {
+            color: #B7D19E !important;
+        }
+        body.dark-mode input,
+        body.dark-mode select,
+        body.dark-mode textarea {
+            background-color: #191412 !important;
+            color: #F5EFE6 !important;
+            border-color: #42362F !important;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F8F3E8;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D97757;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C85A32;
+        }
+
+        @keyframes spinWobble {
+            0% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(120deg) scale(1.15); }
+            50% { transform: rotate(240deg) scale(0.95); }
+            75% { transform: rotate(340deg) scale(1.08); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+        .animate-roulette {
+            animation: spinWobble 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes popIn {
+            0% { opacity: 0; transform: translateY(10px) scale(0.98); }
+            100% { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .card-animate {
+            animation: popIn 0.25s ease-out forwards;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Toast Notification Container (Replaces alert/confirm) -->
+    <div id="toastContainer" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-11/12 max-w-md pointer-events-none"></div>
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-30 bg-cream-50/95 backdrop-blur-md border-b border-cream-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-16 sm:h-20 py-2 flex flex-wrap items-center justify-between gap-2">
+            <!-- Brand Logo -->
+            <button type="button" onclick="switchTab('discover')" class="flex items-center gap-2.5 text-right focus:outline-none">
+                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-terracotta-500 to-terracotta-600 text-white flex items-center justify-center shadow-md text-lg sm:text-2xl shrink-0">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <div>
+                    <span class="font-black text-base sm:text-xl text-terracotta-600 tracking-tight block leading-none">مطبخنا اليومي</span>
+                    <span class="text-[11px] sm:text-xs text-olive-600 font-medium">مكتبة 1,000 وجبة وسفرة ✨</span>
+                </div>
+            </button>
+
+            <!-- Navigation Tabs & Quick Actions -->
+            <nav class="flex items-center flex-wrap gap-1.5 sm:gap-2">
+                <button type="button" id="tabBtn-discover" onclick="switchTab('discover')" class="flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-terracotta-500 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95">
+                    <i class="fa-solid fa-compass"></i>
+                    <span>اكتشف الأكلات</span>
+                </button>
+
+                <button type="button" onclick="openAddRecipeModal()" class="flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-saffron-400/20 hover:bg-saffron-400/35 text-stone-900 border border-saffron-500/40 font-extrabold text-xs sm:text-sm transition active:scale-95">
+                    <i class="fa-solid fa-pen-to-square text-terracotta-600"></i>
+                    <span>أضف وصفتك ✍️</span>
+                </button>
+
+                <button type="button" id="tabBtn-planner" onclick="switchTab('planner')" class="flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs sm:text-sm border border-olive-200 transition active:scale-95">
+                    <i class="fa-regular fa-calendar-days"></i>
+                    <span class="hidden md:inline">جدول الأسبوع</span>
+                    <span id="plannerBadge" class="bg-olive-600 text-white text-[11px] px-1.5 py-0.5 rounded-full">0/7</span>
+                </button>
+
+                <button type="button" id="tabBtn-shopping" onclick="switchTab('shopping')" class="flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs sm:text-sm border border-cream-300 transition active:scale-95">
+                    <i class="fa-solid fa-basket-shopping text-terracotta-600"></i>
+                    <span class="hidden md:inline">قائمة السوق</span>
+                    <span id="cartBadge" class="bg-saffron-400 text-stone-900 font-extrabold text-[11px] px-2 py-0.5 rounded-full">0</span>
+                </button>
+
+                <button type="button" id="themeToggleBtn" onclick="toggleDarkMode()" title="تبديل الوضع الليلي الدافئ" aria-label="تبديل الوضع الليلي الدافئ" class="w-10 h-10 rounded-2xl bg-cream-100 hover:bg-cream-200 text-stone-800 border border-cream-300 flex items-center justify-center text-sm transition active:scale-95">
+                    <i id="themeIcon" class="fa-solid fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern border-b border-cream-200 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/95 border border-cream-300 text-olive-700 text-xs sm:text-sm font-bold mb-3 shadow-sm">
+                <span>👩‍🍳</span>
+                <span>مكتبة شاملة تضم <strong>1,000 وجبة وسفرة متكاملة</strong> لكل يوم</span>
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl font-black text-stone-800 mb-3 leading-tight">
+                هنعمل أكل إيه <span class="text-terracotta-500 underline decoration-saffron-400 decoration-4 underline-offset-8">النهاردة؟</span>
+            </h1>
+
+            <p class="text-stone-600 font-tajawal text-sm sm:text-lg max-w-2xl mx-auto mb-6 leading-relaxed">
+                ابحثي باسم الأكلة أو المكون المتاح في تلاجتك، أو اضغطي زر الحظ عشان نختار لك سفرة متكاملة (طبق رئيسي + طبق جانبي + سلطة) مع البدائل وقائمة السوق!
+            </p>
+
+            <!-- Quick CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
+                <button type="button" id="rouletteBtn" onclick="spinRandomMeal()" class="w-full sm:w-auto flex items-center justify-center gap-3 px-7 py-3.5 rounded-2xl bg-gradient-to-l from-terracotta-500 via-terracotta-600 to-terracotta-500 hover:from-terracotta-600 hover:to-terracotta-700 text-white font-extrabold text-sm sm:text-lg shadow-lg shadow-terracotta-500/25 transition transform hover:-translate-y-0.5 active:scale-95">
+                    <span id="rouletteIcon" class="text-2xl inline-block">🎲</span>
+                    <span>اقترح لي أكلة عشوائية!</span>
+                </button>
+
+                <button type="button" onclick="autoFillWeek(true)" class="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-white hover:bg-cream-100 text-olive-700 font-bold text-sm sm:text-base border-2 border-olive-600/20 shadow-sm transition active:scale-95">
+                    <i class="fa-solid fa-wand-magic-sparkles text-saffron-500"></i>
+                    <span>وزّع الأسبوع تلقائياً</span>
+                </button>
+            </div>
+
+            <!-- Highlighted Random Meal Card -->
+            <div id="rouletteHighlight" class="hidden mt-7 max-w-2xl mx-auto text-right"></div>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+        <!-- ==================== TAB 1: DISCOVER MEALS ==================== -->
+        <div id="view-discover" class="space-y-6">
+            <!-- Recently Viewed Bar -->
+            <section id="recentHistorySection" class="hidden bg-white rounded-3xl p-4 sm:p-5 shadow-2xs border border-cream-200">
+                <div class="flex items-center justify-between gap-2 mb-3">
+                    <h2 class="text-sm sm:text-base font-black text-stone-800 flex items-center gap-2">
+                        <span>👀</span>
+                        <span>أحدث ما شاهدت مؤخراً</span>
+                    </h2>
+                    <button type="button" onclick="clearRecentHistory()" class="text-xs font-bold text-stone-500 hover:text-terracotta-600 transition">
+                        مسح السجل
+                    </button>
+                </div>
+                <div id="recentHistoryList" class="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-1"></div>
+            </section>
+
+            <!-- Search, Family Size & Filters Box -->
+            <section class="bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-cream-200 space-y-5">
+                <!-- Smart Arabic Search Input -->
+                <div>
+                    <label for="searchInput" class="text-sm sm:text-base font-extrabold text-stone-800 flex items-center gap-2 mb-2">
+                        <span class="w-7 h-7 rounded-lg bg-terracotta-500/10 text-terracotta-600 flex items-center justify-center text-sm">🔍</span>
+                        <span>بحث فوري في الـ 1,000 وجبة (باسم الأكلة، الجانبي، السلطة، أو أي مكون):</span>
+                    </label>
+                    <div class="relative flex items-center">
+                        <i class="fa-solid fa-magnifying-glass absolute right-4 text-stone-400 text-base pointer-events-none"></i>
+                        <input
+                            type="text"
+                            id="searchInput"
+                            oninput="handleSearch(this.value)"
+                            onkeyup="handleSearch(this.value)"
+                            placeholder="اكتبي مثلاً: فراخ، فرخه، مكرونه، مكرونة، بطاطس، كفته، كبدة، سمك، إطعام، حرش، سلطات..."
+                            class="w-full pr-11 pl-24 py-3.5 rounded-2xl bg-cream-50 border-2 border-cream-300 focus:border-terracotta-500 focus:bg-white focus:ring-4 focus:ring-terracotta-500/15 outline-none text-sm sm:text-base font-bold text-stone-800 transition"
+                        >
+                        <button
+                            type="button"
+                            id="clearSearchBtn"
+                            onclick="clearSearchInput()"
+                            class="hidden absolute left-3 px-3 py-1.5 rounded-xl bg-terracotta-500/10 hover:bg-terracotta-500/20 text-terracotta-700 font-bold text-xs transition"
+                        >
+                            مسح ✕
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Smart Family Size Converter (1 to 10 Persons) -->
+                <div class="pt-3 border-t border-cream-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3 bg-cream-50/80 p-3.5 rounded-2xl border border-cream-200">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-9 h-9 rounded-xl bg-olive-600 text-white flex items-center justify-center text-base shrink-0">
+                            👨‍👩‍👧‍👦
+                        </span>
+                        <div>
+                            <div class="text-xs sm:text-sm font-black text-stone-800">
+                                حجم الأسرة: <span id="familySizeLabel" class="text-terracotta-600">4 أفراد</span>
+                                <span id="familyMultiplierBadge" class="text-[11px] font-bold text-olive-700 bg-olive-100 px-2 py-0.5 rounded-full mr-1">(الكمية الأصلية)</span>
+                            </div>
+                            <p class="text-[11px] text-stone-500 font-tajawal">تتعدل كميات المكونات تلقائياً في التفاصيل وقائمة السوق (من 1 إلى 10 أفراد)</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center flex-wrap gap-1.5 sm:gap-2">
+                        <button type="button" onclick="stepFamilySize(-1)" aria-label="تقليل عدد الأفراد" class="w-9 h-9 rounded-xl bg-white hover:bg-cream-100 border border-cream-300 font-black text-stone-800 flex items-center justify-center transition active:scale-95">
+                            −
+                        </button>
+                        <div id="familyQuickButtons" class="flex items-center gap-1"></div>
+                        <button type="button" onclick="stepFamilySize(1)" aria-label="زيادة عدد الأفراد" class="w-9 h-9 rounded-xl bg-white hover:bg-cream-100 border border-cream-300 font-black text-stone-800 flex items-center justify-center transition active:scale-95">
+                            +
+                        </button>
+                        <div class="flex items-center gap-1.5 mr-1">
+                            <span class="text-[11px] font-bold text-stone-600">مخصص:</span>
+                            <input type="number" id="familyCustomInput" min="1" max="10" value="4" onchange="setFamilySize(this.value)" oninput="setFamilySize(this.value)" class="w-14 px-2 py-1.5 rounded-xl bg-white border border-cream-300 text-center text-xs font-black">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ingredient & Section Filter -->
+                <div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs sm:text-sm font-extrabold text-stone-700 flex items-center gap-1.5">
+                            <span>🧊</span>
+                            <span>اختاري حسب القسم أو المتاح في التلاجة أو المفضلة:</span>
+                        </span>
+                        <button type="button" id="resetFilterBtn" onclick="resetFilters()" class="hidden text-xs font-extrabold text-terracotta-600 hover:underline">
+                            إعادة ضبط كل الفلاتر ↺
+                        </button>
+                    </div>
+                    <div id="ingredientFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+                </div>
+
+                <!-- Mood & Time Filter -->
+                <div class="pt-3 border-t border-cream-200">
+                    <span class="text-xs sm:text-sm font-extrabold text-stone-700 flex items-center gap-1.5 mb-2">
+                        <span>⏱️</span>
+                        <span>اختاري حسب الوقت والمود:</span>
+                    </span>
+                    <div id="moodFilters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+                </div>
+            </section>
+
+            <!-- Live Results Counter Bar -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-white px-4 py-3 rounded-2xl border border-cream-200 shadow-2xs">
+                <div class="flex items-center flex-wrap gap-2">
+                    <h2 class="text-base sm:text-lg font-black text-stone-800">📚 مكتبة السفرة المتكاملة</h2>
+                    <span id="totalLibraryBadge" class="text-xs font-extrabold bg-olive-600 text-white px-3 py-1 rounded-full">
+                        الإجمالي: 1,000 وجبة
+                    </span>
+                    <span id="favoritesCountBadge" class="text-xs font-extrabold bg-rose-500/10 text-rose-600 px-3 py-1 rounded-full border border-rose-500/20">
+                        المفضلة: 0 ❤️
+                    </span>
+                    <span id="resultsCountBadge" class="text-xs font-extrabold bg-terracotta-500/10 text-terracotta-700 px-3 py-1 rounded-full border border-terracotta-500/20">
+                        المطابق: 1,000 وجبة
+                    </span>
+                </div>
+                <div id="showingRangeText" class="text-xs font-bold text-stone-500">
+                    يتم عرض 1 - 24 من أصل 1,000 وجبة
+                </div>
+            </div>
+
+            <!-- Meals Cards Grid -->
+            <div id="mealsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6"></div>
+
+            <!-- Load More Pagination Controls -->
+            <div id="paginationContainer" class="py-6 flex flex-col items-center justify-center gap-2.5">
+                <button type="button" id="loadMoreBtn" onclick="loadMoreMeals()" class="px-8 py-3.5 rounded-2xl bg-white hover:bg-cream-100 text-terracotta-600 border-2 border-terracotta-500/30 hover:border-terracotta-500 font-extrabold text-sm sm:text-base shadow-sm transition flex items-center gap-2.5 active:scale-95">
+                    <i class="fa-solid fa-angles-down"></i>
+                    <span id="loadMoreText">عرض المزيد (+24 وجبة)</span>
+                </button>
+                <p id="paginationProgress" class="text-xs font-bold text-stone-500"></p>
+            </div>
+        </div>
+
+        <!-- ==================== TAB 2: WEEKLY MEAL PLANNER ==================== -->
+        <div id="view-planner" class="hidden space-y-6">
+            <section class="bg-gradient-to-br from-olive-50 to-cream-100 rounded-3xl p-5 sm:p-8 border border-olive-200 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <span class="inline-block px-3 py-1 rounded-full bg-olive-600 text-white text-xs font-bold mb-2">تخطيط مسبق = راحة بال</span>
+                        <h2 class="text-2xl sm:text-3xl font-black text-stone-800">جدول أكل الأسبوع 📅</h2>
+                        <p class="text-stone-600 text-sm font-tajawal mt-1">رتّبي وجبات الأسبوع من السبت للجمعة بضغطة زر أو اختاري وجبة لكل يوم بنفسك.</p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2.5">
+                        <button type="button" onclick="autoFillWeek(false)" class="px-5 py-3 rounded-2xl bg-olive-600 hover:bg-olive-700 text-white font-extrabold text-xs sm:text-sm shadow-sm transition flex items-center gap-2 active:scale-95">
+                            <i class="fa-solid fa-shuffle"></i>
+                            <span>وزّع الأسبوع تلقائياً</span>
+                        </button>
+                        <button type="button" onclick="addWholeWeekToShopping()" class="px-4 py-3 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-xs sm:text-sm shadow-sm transition flex items-center gap-2 active:scale-95">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                            <span>أضف مكونات الأسبوع للسوق</span>
+                        </button>
+                        <button type="button" onclick="clearWeekPlan()" class="px-4 py-3 rounded-2xl bg-white hover:bg-red-50 text-red-600 border border-red-200 font-bold text-xs sm:text-sm transition active:scale-95">
+                            مسح الجدول
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 7 Days Grid -->
+                <div id="weekGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3.5"></div>
+            </section>
+        </div>
+
+        <!-- ==================== TAB 3: SHOPPING LIST ==================== -->
+        <div id="view-shopping" class="hidden space-y-6">
+            <section class="max-w-3xl mx-auto bg-white rounded-3xl border border-cream-200 shadow-sm overflow-hidden">
+                <!-- Header -->
+                <div class="p-5 sm:p-6 bg-gradient-to-l from-terracotta-500 to-terracotta-600 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center text-2xl shrink-0">
+                            <i class="fa-solid fa-basket-shopping"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-xl sm:text-2xl font-black">قائمة السوق والطلبات 🛒</h2>
+                            <p class="text-xs sm:text-sm text-cream-100">علّمي على اللي اشتريتيه أو ابعتي القائمة جاهزة على الواتساب</p>
+                        </div>
+                    </div>
+                    <button type="button" onclick="copyShoppingListForWhatsApp()" class="px-5 py-3 rounded-2xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-extrabold text-xs sm:text-sm shadow-md flex items-center justify-center gap-2 transition active:scale-95">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>نسخ للواتساب</span>
+                    </button>
+                </div>
+
+                <!-- Add Manual Item Form -->
+                <form onsubmit="addCustomShoppingItem(event)" class="p-4 sm:p-5 bg-cream-50 border-b border-cream-200 flex gap-2.5">
+                    <input type="text" id="customItemInput" placeholder="أضيفي طلب يدوي (مثلاً: عيش بلدي، لبن، زيت، طماطم...)" class="flex-1 px-4 py-3 rounded-xl bg-white border border-cream-300 focus:border-terracotta-500 outline-none text-sm font-bold">
+                    <button type="submit" class="px-5 py-3 rounded-xl bg-olive-600 hover:bg-olive-700 text-white font-extrabold text-sm transition shrink-0 active:scale-95">
+                        + إضافة
+                    </button>
+                </form>
+
+                <!-- Shopping Items List -->
+                <div id="shoppingListContainer" class="p-4 sm:p-6 space-y-2.5 min-h-[220px]"></div>
+
+                <!-- Footer Controls -->
+                <div class="p-4 sm:p-5 bg-cream-50 border-t border-cream-200 flex flex-wrap items-center justify-between gap-3">
+                    <span id="shoppingSummaryText" class="text-xs sm:text-sm font-bold text-stone-600">0 صنف في القائمة</span>
+                    <div class="flex items-center gap-3">
+                        <button type="button" onclick="clearCheckedItems()" class="text-xs sm:text-sm font-bold text-olive-700 hover:underline">
+                            مسح اللي تم شراؤه ✓
+                        </button>
+                        <button type="button" onclick="clearAllShoppingItems()" class="text-xs sm:text-sm font-bold text-red-600 hover:underline">
+                            مسح القائمة بالكامل
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-cream-200 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 text-center">
+            <p class="font-bold text-base sm:text-lg text-white mb-1">مطبخنا اليومي — مكتبة 1,000 وجبة وسفرة عربية ومصرية 💛</p>
+            <p class="text-xs sm:text-sm text-stone-400 font-tajawal">صُمم بحب لتوفير وقتك ومجهودك وإنهاء حيرة "هنعمل أكل إيه النهاردة؟".</p>
+        </div>
+    </footer>
+
+    <!-- Meal Details Modal -->
+    <div id="mealModal" onclick="handleBackdropClose(event, 'mealModal')" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-stone-900/65 backdrop-blur-xs">
+        <div class="bg-cream-50 w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl border border-cream-200 overflow-hidden flex flex-col card-animate">
+            <!-- Modal Header -->
+            <div class="p-5 sm:p-6 bg-gradient-to-l from-terracotta-500 to-terracotta-600 text-white flex items-start justify-between gap-4">
+                <div>
+                    <div id="modalTags" class="flex flex-wrap gap-1.5 mb-2"></div>
+                    <h3 id="modalTitle" class="text-xl sm:text-2xl font-black leading-snug"></h3>
+                    <p id="modalSubtitle" class="text-cream-100 text-xs sm:text-sm mt-1 font-medium"></p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" id="modalFavBtn" class="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-white transition" title="إضافة للمفضلة">
+                        <i class="fa-heart text-base"></i>
+                    </button>
+                    <button type="button" onclick="closeModal('mealModal')" aria-label="إغلاق النافذة" class="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-white transition">
+                        <i class="fa-solid fa-xmark text-lg"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Modal Body -->
+            <div id="modalBody" class="p-5 sm:p-6 overflow-y-auto space-y-5"></div>
+
+            <!-- Modal Footer -->
+            <div id="modalFooter" class="p-4 sm:p-5 bg-white border-t border-cream-200 flex flex-wrap items-center justify-between gap-2.5"></div>
+        </div>
+    </div>
+
+    <!-- Add Custom Recipe Modal -->
+    <div id="addRecipeModal" onclick="handleBackdropClose(event, 'addRecipeModal')" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-4 bg-stone-900/65 backdrop-blur-xs">
+        <div class="bg-white w-full max-w-xl max-h-[90vh] rounded-3xl shadow-2xl border border-cream-200 overflow-hidden flex flex-col card-animate">
+            <div class="p-5 bg-gradient-to-l from-olive-600 to-olive-700 text-white flex items-center justify-between gap-3">
+                <div>
+                    <h3 class="text-lg sm:text-xl font-black">أضف وصفتك الخاصة ✍️</h3>
+                    <p class="text-xs text-olive-100 mt-0.5">ستُحفظ تلقائياً في متصفحك وتظهر في المكتبة والبحث فوراً</p>
+                </div>
+                <button type="button" onclick="closeModal('addRecipeModal')" aria-label="إغلاق النافذة" class="w-9 h-9 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center text-white transition">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
+
+            <form onsubmit="saveCustomRecipe(event)" class="p-5 overflow-y-auto space-y-4">
+                <div>
+                    <label for="customRecipeTitle" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">اسم الأكلة *</label>
+                    <input type="text" id="customRecipeTitle" required placeholder="مثلاً: صينية كوسة بالبشاميل على طريقتي" class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="customRecipeCategory" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">القسم</label>
+                        <select id="customRecipeCategory" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold">
+                            <option value="فراخ">فراخ</option>
+                            <option value="لحمة">لحمة</option>
+                            <option value="الأكل الحرش">الأكل الحرش</option>
+                            <option value="السلطات والمقبلات">السلطات والمقبلات</option>
+                            <option value="وجبات الإطعام">وجبات الإطعام</option>
+                            <option value="كبدة وسجق">كبدة وسجق</option>
+                            <option value="سمك وبحريات">سمك وبحريات</option>
+                            <option value="بدون لحوم واقتصادي">بدون لحوم واقتصادي</option>
+                            <option value="مكرونات ومعجنات">مكرونات ومعجنات</option>
+                            <option value="نواشف وفطار وعشاء">نواشف وفطار وعشاء</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="customRecipeTime" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">وقت التحضير (بالدقائق)</label>
+                        <input type="number" id="customRecipeTime" min="5" max="240" value="30" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="customRecipeSide" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">الصنف الجانبي (اختياري)</label>
+                        <input type="text" id="customRecipeSide" placeholder="مثلاً: أرز بالشعرية" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold">
+                    </div>
+                    <div>
+                        <label for="customRecipeSalad" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">السلطة المناسبة (اختياري)</label>
+                        <input type="text" id="customRecipeSalad" placeholder="مثلاً: سلطة بلدي بالليمون" class="w-full px-3.5 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="customRecipeIngredients" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">المكونات (كل مكون في سطر أو مفصول بفاصلة) *</label>
+                    <textarea id="customRecipeIngredients" rows="3" required placeholder="مثلاً:&#10;كيلو كوسة&#10;2 كوب حليب&#10;معلقتين سمنة" class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold"></textarea>
+                </div>
+
+                <div>
+                    <label for="customRecipeSteps" class="block text-xs sm:text-sm font-extrabold text-stone-800 mb-1.5">خطوات التحضير (كل خطوة في سطر) *</label>
+                    <textarea id="customRecipeSteps" rows="3" required placeholder="مثلاً:&#10;قطّعي الكوسة وشوّحيها في السمنة&#10;حضّري البشاميل وادخليها الفرن 25 دقيقة" class="w-full px-4 py-2.5 rounded-xl bg-cream-50 border border-cream-300 focus:border-olive-600 outline-none text-sm font-bold"></textarea>
+                </div>
+
+                <div class="pt-2 flex items-center justify-end gap-2.5">
+                    <button type="button" onclick="closeModal('addRecipeModal')" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 font-bold text-xs sm:text-sm transition">
+                        إلغاء
+                    </button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-olive-600 hover:bg-olive-700 text-white font-extrabold text-xs sm:text-sm shadow-sm transition active:scale-95">
+                        حفظ الوصفة في المكتبة ✓
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Assign Meal to Day Modal -->
+    <div id="dayAssignModal" onclick="handleBackdropClose(event, 'dayAssignModal')" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-stone-900/65 backdrop-blur-xs">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-cream-200 p-6 card-animate">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="text-lg font-black text-stone-800">اختاري اليوم للوجبة دي 📅</h3>
+                <button type="button" onclick="closeModal('dayAssignModal')" aria-label="إغلاق النافذة" class="w-8 h-8 rounded-full bg-cream-100 hover:bg-cream-200 text-stone-600 flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <p id="assignMealName" class="text-xs sm:text-sm font-bold text-terracotta-700 bg-terracotta-500/10 px-3.5 py-2.5 rounded-xl mb-4"></p>
+            <div id="dayButtonsList" class="grid grid-cols-2 gap-2.5"></div>
+        </div>
+    </div>
+
+    <!-- Application JavaScript -->
+    <script>
+        "use strict";
+
+        // =========================================================================
+        // 1. SAFE LOCAL STORAGE WRAPPER
+        // =========================================================================
+        const SafeStorage = {
+            get(key, fallback) {
+                try {
+                    const raw = window.localStorage.getItem(key);
+                    return raw ? JSON.parse(raw) : fallback;
+                } catch (e) {
+                    return fallback;
+                }
+            },
+            set(key, value) {
+                try {
+                    window.localStorage.setItem(key, JSON.stringify(value));
+                } catch (e) {
+                    // Ignore sandbox/storage quota restrictions gracefully
+                }
+            }
+        };
+
+        // =========================================================================
+        // 2. SMART ARABIC TEXT NORMALIZER
+        // =========================================================================
+        function normalizeArabic(text) {
+            if (!text) return "";
+            return String(text)
+                .toLowerCase()
+                .replace(/[\u064B-\u065F\u0670]/g, "")
+                .replace(/[أإآٱ]/g, "ا")
+                .replace(/ة/g, "ه")
+                .replace(/ى/g, "ي")
+                .replace(/ؤ/g, "و")
+                .replace(/ئ/g, "ي")
+                .replace(/\s+/g, " ")
+                .trim();
+        }
+
+        // =========================================================================
+        // 3. CURATED CULINARY BASE DISHES (50 Dishes x 20 Variations = 1,000 Meals)
+        // =========================================================================
+        const BASE_DISHES = [
+            // --- فراخ (Chicken - 8 dishes) ---
+            {
+                name: "صينية فراخ بالبطاطس في الفرن",
+                emoji: "🍗",
+                category: "فراخ",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 45,
+                ingredients: ["فرخة مقطعة 8 قطع", "كيلو بطاطس حلقات", "عصير طماطم فريش", "بصل حلقات وبهارات"],
+                steps: [
+                    "تبّلي البصل بالملح والفلفل والبهارات والكمون وادعكيه كويس، وقلّبي معاه البطاطس والفراخ.",
+                    "رصّيهم في الصينية وضعي عصير الطماطم ومعلقتين سمنة وغطيها بفويل في فرن سخن 35 دقيقة.",
+                    "ارفعي الفويل آخر 10 دقايق عشان الفراخ تاخد لون تحمير ذهبي جميل."
+                ],
+                substitutes: [
+                    "مفيش عصير طماطم فريش؟ استخدمي معلقتين صلصة متدوبين في كوباية شوربة.",
+                    "مفيش فرخة كاملة؟ أوراك فراخ بس أو دبابيس بتدي نتيجة ممتازة."
+                ]
+            },
+            {
+                name: "شاورما فراخ سوري على الجريل",
+                emoji: "🌯",
+                category: "فراخ",
+                moods: ["سريع 20 دقيقة"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو صدور بانيه شرائح", "علبة زبادي وخل وليمون", "بهارات شاورما وبابريكا", "عيش سوري أو فينو"],
+                steps: [
+                    "شوّحي شرائح البانيه في طاسة سخنة جداً مع معلقة زيت عشان متفقدش عصارتها.",
+                    "ضيفي الزبادي والبهارات والثوم البودر وقلّبي 7 دقايق على نار متوسطة.",
+                    "احشي العيش بالتومية والخيار المخلل وحمصيه دقيقة على الجريل."
+                ],
+                substitutes: [
+                    "مفيش عيش سوري؟ اعمليها فتة شاورما فوق أرز أصفر بالعيش المحمص!"
+                ]
+            },
+            {
+                name: "فراخ بانيه مقرمشة بتتبيلة البصل",
+                emoji: "🍗",
+                category: "فراخ",
+                moods: ["سريع 20 دقيقة", "أكلة بيتي وعزومات"],
+                prepTime: 25,
+                ingredients: ["نصف كيلو صدور بانيه", "مية بصل وليمون", "بيض وبقسماط ناعم", "زيت للتحمير"],
+                steps: [
+                    "تبّلي البانيه في مية البصل والليمون والملح والفلفل نص ساعة.",
+                    "انزلي بيه في البيض المخفوق ثم البقسماط مع الضغط الخفيف عشان الكفر يثبت.",
+                    "اقليه في زيت سخن غزير لحد ما ياخد لون ذهبي مقرمش."
+                ],
+                substitutes: [
+                    "مفيش بقسماط؟ عيش فينو ناشف مطحون أو فيجيتار جاهز أو شوفان مطحون."
+                ]
+            },
+            {
+                name: "فراخ مشوية في الفرن بتتبيلة الزبادي والليمون",
+                emoji: "🔥",
+                category: "فراخ",
+                moods: ["أكلة بيتي وعزومات", "دايت وصحي"],
+                prepTime: 50,
+                ingredients: ["فرخة كاملة أو أوراك", "علبة زبادي وعصير ليمون", "ثوم مفروم وزعتر وبابريكا", "معلقة زيت زيتون"],
+                steps: [
+                    "اعملي فتحات في الفراخ وادعكيها كويس بتتبيلة الزبادي والليمون والثوم والتوابل.",
+                    "رصيها على شبكة فوق صينية فيها مية سخنة عشان تفضل طرية من جوه ومقرمشة من بره.",
+                    "اشويها في فرن حامي 45 دقيقة لحد ما تستوي وتتحمر."
+                ],
+                substitutes: [
+                    "مفيش زبادي؟ لبن رايب أو معلقتين مايونيز مع خل وليمون."
+                ]
+            },
+            {
+                name: "فاهيتا فراخ بالمشروم والفلفل الألوان",
+                emoji: "🌮",
+                category: "فراخ",
+                moods: ["سريع 20 دقيقة", "دايت وصحي"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو صدور فراخ شرائح", "فلفل ألوان شرائح", "بصل جوانح ومشروم", "صويا صوص وكمون وبابريكا"],
+                steps: [
+                    "شوّحي شرائح الفراخ في طاسة سخنة مع معلقة زيت وتوابل الفاهيتا لحد ما تستوي.",
+                    "انزلي بالبصل والفلفل الألوان والمشروم وقلّبي 4 دقايق عشان الخضار يفضل مقرمش.",
+                    "ضيفي رشة صويا صوص وعصرة ليمون وقدميها سخنة."
+                ],
+                substitutes: [
+                    "مفيش مشروم أو فلفل ألوان؟ فلفل أخضر رومي وبصل وطماطم جامدة شرائح."
+                ]
+            },
+            {
+                name: "كفتة فراخ مشوية على الجريل بالبقدونس",
+                emoji: "🍢",
+                category: "فراخ",
+                moods: ["سريع 20 دقيقة", "دايت وصحي"],
+                prepTime: 25,
+                ingredients: ["نصف كيلو صدور وأوراك مفرومة", "بصلة مبشورة معصورة", "بقدونس مفروم وفلفل أحمر", "معلقتين بقسماط للتماسك"],
+                steps: [
+                    "اخلطي الفراخ المفرومة مع البصل المعصور والبقدونس والبهارات والبقسماط.",
+                    "صبّعي الكفتة على أسياخ أو باليد وادهنيها مسحة زيت.",
+                    "اشويها على جريل سخن أو في الفرن 15 دقيقة مع تقليبها على كل الجوانب."
+                ],
+                substitutes: [
+                    "الكفتة طرية شوية؟ ريّحيها في التلاجة ربع ساعة أو زودي معلقة دقيق."
+                ]
+            },
+            {
+                name: "شيش طاووق مشوي بتتبيلة المستردة والزبادي",
+                emoji: "🍢",
+                category: "فراخ",
+                moods: ["أكلة بيتي وعزومات", "دايت وصحي"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو أوراك مخلي مكعبات", "علبة زبادي ومعلقة مستردة", "فلفل ألوان وبصل مكعبات", "خل وليمون وزعتر"],
+                steps: [
+                    "تبّلي مكعبات الأوراك في الزبادي والمستردة والليمون والتوابل.",
+                    "رصّي الفراخ بالتبادل مع مكعبات البصل والفلفل في أعواد الشيش.",
+                    "اشويها على جريل سخن أو صينية في الفرن 20 دقيقة."
+                ],
+                substitutes: [
+                    "مفيش أوراك مخلي؟ صدور فراخ مقطعة مكعبات كبيرة بس متطوليش عليها في السوا."
+                ]
+            },
+            {
+                name: "صينية أجنحة دجاج مشوية بصوص الباربكيو والعسل",
+                emoji: "🍗",
+                category: "فراخ",
+                moods: ["اقتصادي آخر الشهر", "سريع 20 دقيقة"],
+                prepTime: 30,
+                ingredients: ["كيلو أجنحة دجاج", "معلقتين كاتشب ومعلقة عسل", "صويا صوص وثوم بودر", "بابريكا وزيت"],
+                steps: [
+                    "تبّلي الأجنحة بالملح والفلفل والبابريكا والثوم البودر واشويها في الفرن 20 دقيقة.",
+                    "اخلطي الكاتشب والعسل والصويا صوص وادهني بيهم الأجنحة.",
+                    "دخليها تحت الشواية 5 دقايق تتكرمل وتلمع."
+                ],
+                substitutes: [
+                    "مفيش صويا صوص أو عسل؟ معلقة صلصة مع رشة سكر وخل وبهارات."
+                ]
+            },
+
+            // --- لحمة (Beef & Lamb - 7 dishes) ---
+            {
+                name: "كفتة داوود باشا بصلصة الطماطم والثوم",
+                emoji: "🍖",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو لحمة مفرومة", "بصلة مفرومة معصورة", "عصير طماطم وثوم مفروم", "دقيق لتعفير الكفتة"],
+                steps: [
+                    "اعجني اللحمة مع البصل والتوابل وكوّريها كور متوسطة وعفّريها بالدقيق.",
+                    "حمّري الكرات في معلقة سمنة لحد ما تاخد لون بني حلو وشيليها.",
+                    "شوّحي الثوم وانزلي بعصير الطماطم يتسبك، ورجعي الكفتة تكمل سوا 10 دقايق."
+                ],
+                substitutes: [
+                    "عايزة تزودي الكمية؟ ضيفي بطاطساية مبشورة ومعصورة لعجينة الكفتة."
+                ]
+            },
+            {
+                name: "حواوشي بلدي مقرمش في الفرن",
+                emoji: "🥙",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات", "اقتصادي آخر الشهر"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو لحمة مفرومة ملبسة", "نصف كيلو بصل مفروم", "فلفل رومي وحامي", "عيش بلدي طازة وبهارات حواوشي"],
+                steps: [
+                    "اخلطي اللحمة مع البصل والفلفل والبهارات كويس جداً.",
+                    "احشي العيش البلدي بطبقة لحمة متوسطة وادهني الرغيف بالسمنة والزيت.",
+                    "سويه في فرن حامي 20 دقيقة مع تقليبه على الوش التاني."
+                ],
+                substitutes: [
+                    "عايزة تضاعفي الكمية؟ كوباية برغل ناعم منقوع ومعصور بتضاعف الكمية وتخليه متماسك."
+                ]
+            },
+            {
+                name: "طاجن بامية باللحمة الضاني أو الكندوز",
+                emoji: "🍲",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 50,
+                ingredients: ["نصف كيلو لحمة مكعبات مسلوقة", "نصف كيلو بامية متقمعة", "عصير طماطم وبصل", "ثوم مفروم وكزبرة ناشفة للطشة"],
+                steps: [
+                    "شوّحي البصل في سمنة وانزلي بعصير الطماطم يتسبك، وضعي اللحمة بالشوربة.",
+                    "ضيفي البامية تغلي غلوتين وبعدين انقليها في طاجن فخار في الفرن.",
+                    "اعملي طشة ثوم وكزبرة على الوش قبل التقديم مباشرة."
+                ],
+                substitutes: [
+                    "مفيش لحمة؟ تتعمل بالشوربة وطشة الثوم والكزبرة وقرن فلفل حامي وتبقى تحفة!"
+                ]
+            },
+            {
+                name: "كباب حلة بالبصل المكرمل والبهارات",
+                emoji: "🥩",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 45,
+                ingredients: ["نصف كيلو لحمة مكعبات صغيرة", "نصف كيلو بصل جوانح", "فصين ثوم وحبهان وورق لورا", "معلقة سمنة وفلفل أسود"],
+                steps: [
+                    "شوّحي اللحمة في سمنة سخنة تاخد صدمة ولون بني من كل الجوانب.",
+                    "ضيفي البصل الجوانح والتوابل وقلّبي لحد ما البصل يدبل ويتكرمل.",
+                    "زوّدي نص كوباية مية سخنة كل شوية على نار هادية لحد ما اللحمة تدوب."
+                ],
+                substitutes: [
+                    "عايزة تزودي الوجبة؟ ضيفي مكعبات بطاطس محمرة في آخر 10 دقايق تشرب من الصوص."
+                ]
+            },
+            {
+                name: "ورقة لحمة بالخضار المشكل في الفرن",
+                emoji: "🥘",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات", "دايت وصحي"],
+                prepTime: 55,
+                ingredients: ["نصف كيلو لحمة شرائح رفيعة", "بطاطس وكوسة وجزر وبصل", "طماطم وفلفل رومي", "ورق زبدة وفويل"],
+                steps: [
+                    "تبّلي شرائح اللحمة والخضار بالملح والفلفل والبهارات والزعتر ومعلقة سمنة.",
+                    "افرشي ورق فويل وفوقه ورق زبدة في صينية وحطي الخضار وفوقه اللحمة.",
+                    "اقفلي الورقة كويس جداً ودخليها فرن سخن 50 دقيقة."
+                ],
+                substitutes: [
+                    "مفيش ورق زبدة؟ استخدمي صينية متغطية بغطا محكم أو ورق فويل مدهون زيت."
+                ]
+            },
+            {
+                name: "كفتة الحاتي المشوية في الفرن على الفحم",
+                emoji: "🍢",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات", "دايت وصحي"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو لحمة مفرومة بنسبة دهن", "تفل بصلة كبيرة معصورة", "بقدونس مفروم ورشة بيكنج بودر", "فحمة للتدخين"],
+                steps: [
+                    "اعجني اللحمة كويس جداً مع تفل البصل والبيكنج بودر والملح والفلفل 5 دقايق.",
+                    "صبّعيها وادهنيها بمية البصل واشويها في فرن حامي 20 دقيقة.",
+                    "ولّعي حتة فحمة وطفيها بنقطة زيت جوه الصينية وغطيها دقيقتين."
+                ],
+                substitutes: [
+                    "مفيش فحم؟ تتشوي على الجريل مع بصل وطماطم مشويين بتاخد ريحة الشوي."
+                ]
+            },
+            {
+                name: "طاجن تورلي باللحمة والخضار في الفرن",
+                emoji: "🥘",
+                category: "لحمة",
+                moods: ["أكلة بيتي وعزومات", "دايت وصحي"],
+                prepTime: 45,
+                ingredients: ["لحمة مسلوقة بالشوربة", "بسلة وجزر وكوسة وبطاطس وفاصوليا", "عصير طماطم وبصل وثوم", "ملح وفلفل وبهارات"],
+                steps: [
+                    "شوّحي البصل والثوم والخضار المشكل في معلقة سمنة 5 دقايق.",
+                    "ضيفي عصير الطماطم والشوربة واللحمة يغلوا غلوة على النار.",
+                    "صبيهم في طاجن فخار ودخليه الفرن نص ساعة يتسبك ووشه يتحمر."
+                ],
+                substitutes: [
+                    "مفيش خضار فريش متنوع؟ كيس خضار مشكل مجمد بيوفر وقت ومجهود كبير."
+                ]
+            },
+
+            // --- الأكل الحرش (Haresh - 8 dishes) ---
+            {
+                name: "مسقعة بلدي مشطشطة بالخل والثوم واللحمة المفرومة",
+                emoji: "🌶️",
+                category: "الأكل الحرش",
+                moods: ["أكلة بيتي وعزومات", "اقتصادي آخر الشهر"],
+                prepTime: 35,
+                ingredients: ["كيلو باذنجان رومي وفلفل حامي", "ربع كيلو لحمة مفرومة معصجة", "طماطم مفرومة وثوم وخل أبيض", "كمون وكزبرة وعيش بلدي"],
+                steps: [
+                    "اقلي شرائح الباذنجان والفلفل الحامي والبطاطس أو اشويهم بمسحة زيت في الفرن.",
+                    "شوّحي الثوم المفروم وطشّيه بالخل وانزلي بالطماطم والكمون والكزبرة تتسبك.",
+                    "رصّي طبقة باذنجان وفلفل، في النص العصاج، وباقي الباذنجان والصلصة ودخليها الفرن 15 دقيقة."
+                ],
+                substitutes: [
+                    "مفيش لحمة مفرومة؟ تتعمل سادة بالخل والثوم والفلفل الحامي والبطاطس وتبقى أكل حرش أصلي!"
+                ]
+            },
+            {
+                name: "كشري مصري بالدقة والشطة الزيت والتقلية",
+                emoji: "🍲",
+                category: "الأكل الحرش",
+                moods: ["اقتصادي آخر الشهر", "أكلة بيتي وعزومات"],
+                prepTime: 35,
+                ingredients: ["كوب عدس بجبة منقوع", "كوب أرز ونصف كيس شعرية", "كيس مكرونة صغيرة وحمص مسلوق", "بصل للتقلية وطماطم وثوم وخل وشطة"],
+                steps: [
+                    "حمّري البصل الجوانح في زيت غزير لحد ما يقرمش وشيليه، واستخدمي الزيت في باقي الأكلة.",
+                    "شوّحي الشعرية ثم الأرز والعدس والمكرونة فوق بعض وغطيهم بمية مغلية وكمون يتشربوا.",
+                    "اعملي الصلصة بالثوم والخل وعصير الطماطم، وجهزي دقة الثوم والليمون والشطة الزيت."
+                ],
+                substitutes: [
+                    "مفيش حمص؟ التقلية المقرمشة والدقة والشطة هيقوموا بالواجب وزيادة!"
+                ]
+            },
+            {
+                name: "صينية رنجة مشوية بالطحينة والبصل الأخضر والليمون",
+                emoji: "🐟",
+                category: "الأكل الحرش",
+                moods: ["سريع 20 دقيقة"],
+                prepTime: 15,
+                ingredients: ["رنجة مدخنة مخليّة من الشوك", "طحينة خام وخل وليمون", "طماطم وفلفل حامي وبصل أخضر", "زيت وكمون وعيش بلدي"],
+                steps: [
+                    "شوّحي الرنجة على النار أو في طاسة سخنة دقيقتين عشان الجلد يتقشر بسهولة وخليها من الشوك.",
+                    "قطّعي الرنجة مكعبات وقلبيها مع الطماطم والفلفل الحامي والطحينة المخففة بالخل والليمون.",
+                    "رشي عليها زيت وكمون وقدميها مع بصل أخضر وبطاطس محمرة وعيش بلدي طازة."
+                ],
+                substitutes: [
+                    "مش حابة الطحينة على الرنجة؟ اعمليها سلطة رنجة بالمايونيز أو بالزيت والليمون والفلفل الألوان."
+                ]
+            },
+            {
+                name: "طاسة فول بالزيت الحار والطحينة والطماطم المخللة",
+                emoji: "🫘",
+                category: "الأكل الحرش",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 10,
+                ingredients: ["علبتين فول مدمس بلدي", "زيت حار أو زيت زيتون وطحينة", "فص ثوم مهروس وكمون وليمون", "فلفل حامي وطماطم مخللة"],
+                steps: [
+                    "سخّني الفول مع شوية مية واهرسي نصه بالشوكة عشان يبقى كريمي.",
+                    "تبّليه بالثوم المهروس والكمون والملح وعصير ليمونة كاملة.",
+                    "حطيه في الطبق وزينيه بالطحينة والزيت الحار والفلفل الحامي والعيش البلدي السخن."
+                ],
+                substitutes: [
+                    "مفيش زيت حار؟ سمنة بلدي سايحة أو زيت زيتون مع رشة شطة وكمون."
+                ]
+            },
+            {
+                name: "طعمية بيتي سخنة بالسمسم والكزبرة محشية هريسة",
+                emoji: "🧆",
+                category: "الأكل الحرش",
+                moods: ["اقتصادي آخر الشهر", "سريع 20 دقيقة"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو عجينة طعمية طازة", "سمسم وكزبرة ناشفة حصى", "هريسة شطة وبصل مفروم للحشو", "زيت للتحمير وعيش بلدي"],
+                steps: [
+                    "اضربي عجينة الطعمية بالمضرب دقيقتين مع رشة كربوناتو عشان تبقى هشة وخفيفة.",
+                    "شكّليها أقراص واحشيها شوية هريسة شطة وبصل، وغطي الوش بالسمسم والكزبرة.",
+                    "اقليها في زيت سخن غزير لحد ما تتحمر وتقرمش من بره."
+                ],
+                substitutes: [
+                    "مش حابة تحشيها؟ اعمليها عجة طعمية في الطاسة ببيضة وسمسم على الوش."
+                ]
+            },
+            {
+                name: "ملوخية خضراء بالطشة والتقلية مع فراخ محمرة",
+                emoji: "🥬",
+                category: "الأكل الحرش",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو ملوخية خضراء مخرطة", "شوربة دسمة سخنة", "رأس ثوم مفروم ومعلقة كبيرة كزبرة ناشفة", "معلقتين سمنة بلدي للطشة"],
+                steps: [
+                    "اغلي الشوربة مع فص ثوم ني ورشة كزبرة، وانزلي بالملوخية وقلبيها بالمضرب لحد ما تفك.",
+                    "أول ما تبدأ ترفع من الجناب اطفي النار فوراً عشان متسقطش.",
+                    "حمّري الثوم والكزبرة في السمنة البلدي لحد ما يبقى لونهم ذهبي وطشّيهم على الملوخية."
+                ],
+                substitutes: [
+                    "مفيش ملوخية خضراء فريش؟ كيس ملوخية مجمدة تفكيه في الشوربة بنفس الطشة بيطلع ممتاز."
+                ]
+            },
+            {
+                name: "بصارة صعيدي أصيلة بالتقلية المقرمشة والنعناع",
+                emoji: "🥣",
+                category: "الأكل الحرش",
+                moods: ["اقتصادي آخر الشهر", "أكلة بيتي وعزومات"],
+                prepTime: 30,
+                ingredients: ["ربع كيلو فول مدشوش منقوع", "شبت وبقدونس وكزبرة خضراء", "بصلة وثوم ونعناع ناشف وكمون", "بصل جوانح محمر للتزيين"],
+                steps: [
+                    "اسلقي الفول المدشوش مع البصل والثوم والخضرة لحد ما الفول يتهري تماماً.",
+                    "اضربي الخليط في الخلاط ورجعيه على النار مع الكمون والملح والنعناع الناشف يغلي غلوتين.",
+                    "اغرفيه في أطباق وزينيه بالبصل المقرمش وقدميه مع باذنجان مخلل وعيش بلدي."
+                ],
+                substitutes: [
+                    "مفيش نعناع ناشف؟ طشة ثوم وكزبرة خضراء في معلقة زيت بتدي طعم رائع."
+                ]
+            },
+            {
+                name: "بطاطس مهروسة بالثوم والكمون والبيض المدحرج",
+                emoji: "🥔",
+                category: "الأكل الحرش",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 20,
+                ingredients: ["كيلو بطاطس مسلوقة", "فصين ثوم مفرومين وكمون وشطة", "معلقتين سمنة بلدي وبقدونس", "4 بيضات مسلوقة ومدحرجة"],
+                steps: [
+                    "اهرسي البطاطس السخنة كويس مع السمنة البلدي والملح والكمون والشطة.",
+                    "شوّحي فصين الثوم في معلقة سمنة وانزلي بيهم على البطاطس المهروسة مع البقدونس.",
+                    "دحرجي البيض المسلوق في سمنة بلدي وقدميه جنب البطاطس والعيش البلدي."
+                ],
+                substitutes: [
+                    "عايزة تغيري؟ اعمليها بطاطس بالبيض في الطاسة مع فلفل حامي وطماطم."
+                ]
+            },
+
+            // --- السلطات والمقبلات (Salads & Appetizers - 8 dishes) ---
+            {
+                name: "سلطة بلدي مصرية مشطشطة بمية السلطة",
+                emoji: "🥗",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "دايت وصحي", "اقتصادي آخر الشهر"],
+                prepTime: 10,
+                ingredients: ["طماطم جامدة وخيار وفلفل رومي وحامي", "بصل أحمر جوانح وبقدونس وجرجير", "ثوم مفروم وكمون وشطة وخل وليمون", "كوب مية ساقعة وتلج"],
+                steps: [
+                    "قطّعي الخضار مكعبات متوسطة والبصل شرائح رفيعة مفروكة بشوية ملح وكمون.",
+                    "اخلطي عصير الليمون والخل والثوم والكمون والشطة والملح مع كوباية مية ساقعة.",
+                    "قلّبي الخضار في التتبيلة وسيبيها في التلاجة ربع ساعة قبل التقديم."
+                ],
+                substitutes: [
+                    "مفيش جرجير؟ شبت وكزبرة خضراء أو نعناع فريش بيدوا انتعاش هايل."
+                ]
+            },
+            {
+                name: "بابا غنوج مشوي على النار بالطحينة والليمون",
+                emoji: "🍆",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "دايت وصحي", "اقتصادي آخر الشهر"],
+                prepTime: 20,
+                ingredients: ["حبتين باذنجان رومي كبار", "3 معالق طحينة خام", "فصين ثوم مهروسين وكمون", "عصير ليمون وخل وزيت زيتون وبقدونس"],
+                steps: [
+                    "اشوي الباذنجان على عين البوتاجاز مباشرة أو تحت الشواية لحد ما يطرى وياخد ريحة الشوي.",
+                    "قشّريه واهرسيه بالشوكة عشان يفضل فيه قوام، وضعي عليه الطحينة والليمون والخل والثوم والكمون.",
+                    "زينيه بزيت الزيتون والبقدونس والرمان أو الشطة."
+                ],
+                substitutes: [
+                    "مفيش طحينة؟ اعمليه سلطة باذنجان مشوي بالزبادي والثوم أو بالطماطم والفلفل المشوي."
+                ]
+            },
+            {
+                name: "فتوش لبناني مقرمش بدبس الرمان والسماق",
+                emoji: "🥙",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "دايت وصحي"],
+                prepTime: 15,
+                ingredients: ["خس وطماطم وخيار وفجل وبصل أخضر", "عيش شامي مقطع ومحمص في الفرن", "معلقتين دبس رمان ومعلقة سماق", "زيت زيتون وعصير ليمون ونعناع ناشف"],
+                steps: [
+                    "قطّعي العيش الشامي مربعات ورشيه زيت زيتون وحمصيه في الفرن لحد ما يقرمش.",
+                    "قطّعي الخضار مكعبات كبيرة واخلطيها مع البقدونس والنعناع.",
+                    "اخلطي زيت الزيتون ودبس الرمان والليمون والسماق وصبيهم وقت التقديم مع العيش المحمص."
+                ],
+                substitutes: [
+                    "مفيش دبس رمان؟ عصير ليمون مع نص معلقة عسل نحل ورشة سماق."
+                ]
+            },
+            {
+                name: "تبولة شامية بالبرغل والبقدونس والليمون",
+                emoji: "🌿",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "دايت وصحي"],
+                prepTime: 15,
+                ingredients: ["3 حزم بقدونس مفروم ناعم جداً", "حبة طماطم جامدة مقطعة صغير وبصل أخضر", "3 معالق برغل ناعم منقوع", "عصير ليمونتين وزيت زيتون ونعناع"],
+                steps: [
+                    "انقعي البرغل في عصير الليمون 10 دقايق لحد ما يطرى ويتشرب المزازة.",
+                    "افرمي البقدونس والنعناع ناعم جداً واخلطيهم مع الطماطم والبصل الأخضر.",
+                    "ضيفي البرغل وزيت الزيتون والملح وقلّبيهم برفق وقدميها مع ورق خس."
+                ],
+                substitutes: [
+                    "عايزاها خالية من الجلوتين؟ استبدلي البرغل بالكينوا المسلوقة أو القرنبيط المبشور ناعم."
+                ]
+            },
+            {
+                name: "سلطة كول سلو كريمي زي المطاعم",
+                emoji: "🥬",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 10,
+                ingredients: ["نصف كرنبة سلطة بيضاء مبشورة ناعم", "جزرتين مبشورين ناعم", "4 معالق مايونيز ومعلقتين زبادي", "معلقة عسل أبيض أو سكر ومعلقة خل"],
+                steps: [
+                    "ابشري الكرنب والجزر ناعم جداً وصفيهم من أي سوائل.",
+                    "اخلطي المايونيز والزبادي والعسل والخل ورشة ملح وفلفل لحد ما الصوص ينعم.",
+                    "قلّبي الخضار في الصوص وغطيها في التلاجة ساعة على الأقل قبل التقديم."
+                ],
+                substitutes: [
+                    "مفيش عسل أبيض؟ معلقة سكر أبيض متدوبة في الخل بتدي نفس الطعم الأصلي."
+                ]
+            },
+            {
+                name: "باذنجان مخلل بالدقة والثوم والفلفل الحامي",
+                emoji: "🍆",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 15,
+                ingredients: ["نصف كيلو باذنجان عروس أسود أو أبيض", "فلفل أحمر وأخضر حامي مفروم", "رأس ثوم مفروم وكمون وكزبرة", "عصير 3 ليمونات وخل أبيض"],
+                steps: [
+                    "اسلقي الباذنجان في مية مغلية مع معلقة خل لحد ما يطرى (أو اقليه في الزيت).",
+                    "اخلطي الثوم والفلفل المفروم والكمون والكزبرة والملح والخل والليمون لعمل الدقة.",
+                    "افتحي الباذنجان وهو دافي واحشيه بالدقة ورصّيه في علبة مع باقي عصير الليمون."
+                ],
+                substitutes: [
+                    "المسلوق أخف بكتير من المقلي وبيعيش في التلاجة طول الأسبوع جنب أي أكلة!"
+                ]
+            },
+            {
+                name: "سلطة بطاطس بالمايونيز والشبت والبصل الأخضر",
+                emoji: "🥔",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو بطاطس مكعبات مسلوقة", "3 معالق مايونيز ومعلقة زبادي ومستردة", "شبت مفروم وبصل أخضر", "ملح وفلفل أسود وعصرة ليمون"],
+                steps: [
+                    "اسلقي مكعبات البطاطس في مية بملح بحيث تفضل متماسكة ومتتهريش، وسيبيها تبرد.",
+                    "اخلطي المايونيز والزبادي والمستردة والليمون والتوابل.",
+                    "قلّبي البطاطس مع الصوص والشبت والبصل الأخضر وقدميها باردة."
+                ],
+                substitutes: [
+                    "عايزاها دايت بدون مايونيز؟ اعمليها بزيت الزيتون والليمون والكمون والشبت والثوم."
+                ]
+            },
+            {
+                name: "سلطة زبادي بالخيار والنعناع والثوم",
+                emoji: "🥒",
+                category: "السلطات والمقبلات",
+                moods: ["سريع 20 دقيقة", "دايت وصحي"],
+                prepTime: 10,
+                ingredients: ["علبتين زبادي بلدي أو يوناني", "خيارتين مبشورين ومعصورين من المية", "فص ثوم صغير مهروس", "نعناع ناشف أو فريش وزيت زيتون"],
+                steps: [
+                    "ابشري الخيار واعصريه بإيدك كويس جداً عشان السلطة متبقاش صايصة.",
+                    "اضربي الزبادي بالشوكة مع الثوم والملح والنعناع.",
+                    "قلّبي الخيار مع الزبادي وزيني الوش بنقطتين زيت زيتون وورقة نعناع."
+                ],
+                substitutes: [
+                    "مفيش نعناع؟ شبت مفروم ناعم مع عصرة ليمون بيدي طعم منعش جداً."
+                ]
+            },
+
+            // --- وجبات الإطعام (Community & Packed Meals - 7 dishes) ---
+            {
+                name: "وجبة إطعام فراخ مشوية وأرز بسمتي وخضار سوتيه وبلح",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 45,
+                ingredients: ["4 قطع فراخ مشوية متبلة", "2 كوب أرز بسمتي بالبهارات", "بسلة وجزر أو خضار سوتيه", "4 علب إطعام + عيش وطحينة وبلح"],
+                steps: [
+                    "تبّلي قطع الفراخ واشويها في الفرن جيداً بحيث تبقى متماسكة ومناسبة للتعبئة.",
+                    "اطبخي الأرز البسمتي مفلفل مع الخضار السوتيه أو البسلة والجزر، وجهّزي الطحينة أو المخلل.",
+                    "قسّمي الوجبة في علب محكمة الغلق مع رغيف عيش وحبات بلح أو قطعة حلو بسيط."
+                ],
+                substitutes: [
+                    "يمكن استبدال الأرز البسمتي بأرز بالشعرية أو أرز أبيض مصري مفلفل."
+                ]
+            },
+            {
+                name: "وجبة إطعام كباب حلة وأرز حبة وحبة وفاصوليا وبلح",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 50,
+                ingredients: ["نصف كيلو لحمة كباب حلة بالبصل", "2 كوب أرز حبة وحبة", "فاصوليا مطبوخة متماسكة", "4 علب إطعام + عيش ومخلل وبلح"],
+                steps: [
+                    "اطبخي اللحمة مع البصل المكرمل حتى تنضج تماماً وتحتفظ بصوص كثيف.",
+                    "جهّزي الأرز حبة وحبة مع الفاصوليا بحيث يسهل تعبئته دون أن يفرط.",
+                    "عبّي كل علبة بالمكونات الأساسية مع الخبز والمخلل وحبة فاكهة أو بلح."
+                ],
+                substitutes: [
+                    "يمكن تبديل الفاصوليا بمكعبات البطاطس المشوية أو المطبوخة."
+                ]
+            },
+            {
+                name: "وجبة إطعام كبدة إسكندراني ومكرونة بالصلصة وبطاطس وطحينة",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 25,
+                ingredients: ["نصف كيلو كبدة إسكندراني متبلة", "كيس مكرونة بالصلصة أو أرز بالشعرية", "بطاطس محمرة أو ودجز", "4 علب إطعام + سلطة طحينة ومخلل"],
+                steps: [
+                    "شوّحي الكبدة سريعاً على نار عالية مع الثوم والكمون والكزبرة والخل والليمون.",
+                    "اسلقي المكرونة وقلّبيها في صلصة متماسكة، وجهّزي البطاطس المحمرة أو الودجز.",
+                    "عبي الكبدة والمكرونة والبطاطس في علب الإطعام مع عبوة صغيرة من الطحينة والمخلل."
+                ],
+                substitutes: [
+                    "يمكن استبدال الكبدة بسجق شرقي متقطع مع أرز بالشعرية."
+                ]
+            },
+            {
+                name: "وجبة إطعام سجق شرقي وأرز بالشعرية وبطاطس ودجز ومخلل",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["سريع 20 دقيقة", "أكلة بيتي وعزومات"],
+                prepTime: 30,
+                ingredients: ["نصف كيلو سجق شرقي مقطع", "2 كوب أرز بالشعرية مفلفل", "بطاطس ودجز متبلة ومخبوزة", "4 علب إطعام + طحينة ومخلل"],
+                steps: [
+                    "شوّحي السجق مع البصل والفلفل والطماطم حتى ينضج ويتماسك الصوص.",
+                    "اطبخي الأرز بالشعرية وجهّزي البطاطس الودجز والسلطة أو المخلل.",
+                    "وزّعي الحصص بالتساوي في العلب مع الحفاظ على تهوية خفيفة قبل غلقها."
+                ],
+                substitutes: [
+                    "يمكن تقديم السجق مع مكرونة بالصلصة أو عيش بلدي ساخن."
+                ]
+            },
+            {
+                name: "وجبة إطعام أرز بالخلطة مع كبد وقوانص أو فراخ ومخلل",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["أكلة بيتي وعزومات", "اقتصادي آخر الشهر"],
+                prepTime: 40,
+                ingredients: ["2 كوب أرز بالخلطة والبهارات", "كبد وقوانص أو قطع فراخ متبلة", "قرفة وزبيب أو سوداني", "4 علب إطعام + مخلل وحلو بسيط"],
+                steps: [
+                    "نظّفي الكبد والقوانص جيداً واطبخيها مع البصل والبهارات حتى تنضج وتنشف سوائلها.",
+                    "اطبخي الأرز بالخلطة مع القرفة والبهارات واخلطي معه القوانص أو قطع الفراخ.",
+                    "عبي الوجبات في علب محكمة للتوزيع السريع مع قطعة كيك أو تمر."
+                ],
+                substitutes: [
+                    "يمكن الاعتماد على كبد وقوانص الفراخ كبديل اقتصادي ومغذٍ جداً."
+                ]
+            },
+            {
+                name: "وجبة إطعام مكرونة بشاميل أو نجرسكو في علب محكمة",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 50,
+                ingredients: ["مكرونة بالبشاميل أو نجرسكو فراخ", "لحمة مفرومة أو قطع فراخ", "بشاميل كريمي متماسك", "4 علب إطعام + مخلل أو بلح"],
+                steps: [
+                    "جهّزي صينية المكرونة بالبشاميل أو النجرسكو بحيث يكون البشاميل متماسكاً ليسهل تقطيعه.",
+                    "اخبزيها في الفرن حتى تتماسك وتأخذ لوناً ذهبياً جميلاً ثم اتركيها تهدأ قليلاً.",
+                    "قطّعيها حصصاً متساوية وضعي كل حصة في علبة محكمة سهلة الحمل والتوزيع."
+                ],
+                substitutes: [
+                    "يمكن خبز الخليط مباشرة في قوالب/علب صغيرة مناسبة للتوزيع."
+                ]
+            },
+            {
+                name: "وجبة إطعام فول وطعمية وبطاطس وجبن للإفطار أو السحور",
+                emoji: "🍱",
+                category: "وجبات الإطعام",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 20,
+                ingredients: ["فول متبل بالزيت والليمون والكمون", "أقراص طعمية مقرمشة وبطاطس محمرة", "جبنة بيضاء أو قريش بالطماطم", "4 علب إطعام + عيش بلدي وبلح"],
+                steps: [
+                    "جهّزي الفول المتبل والبطاطس المحمرة والطعمية والجبنة في أوعية نظيفة وجافة.",
+                    "قسّمي المكونات في علب الإطعام مع الحفاظ على الطعمية والعيش في كيس منفصل لعدم طراوتهما.",
+                    "أضيفي حبات بلح أو فاكهة لتكون وجبة إفطار أو سحور متكاملة ومشبعة."
+                ],
+                substitutes: [
+                    "يمكن إضافة بيض مسلوق أو باذنجان مخلل حسب المتاح."
+                ]
+            },
+
+            // --- كبدة وسجق (Liver & Sausage - 3 dishes) ---
+            {
+                name: "كبدة إسكندراني بالثوم والفلفل الحامي",
+                emoji: "🥖",
+                category: "كبدة وسجق",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 15,
+                ingredients: ["نصف كيلو كبدة عصافيري", "فلفل رومي وحامي شرائح", "ثوم مفروم وكمون وكزبرة", "خل وليمون"],
+                steps: [
+                    "تبّلي الكبدة بالثوم والكمون والكزبرة والخل والليمون بدون غسلها بالمية.",
+                    "انزلي بالكبدة في زيت سخن جداً على نار عالية مع التقليب السريع 5 دقايق.",
+                    "ضيفي الفلفل الرومي والحامي في آخر دقيقتين عشان يفضل مقرمش."
+                ],
+                substitutes: [
+                    "مفيش طحينة للجنب؟ سلطة طماطم مخللة بالثوم والكمون والخل."
+                ]
+            },
+            {
+                name: "سجق شرقي إسكندراني بالبصل والطماطم",
+                emoji: "🌭",
+                category: "كبدة وسجق",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو سجق بلدي", "بصل جوانح وفلفل ألوان", "طماطم مكعبات وفصين ثوم", "بهارات وملح خفيف"],
+                steps: [
+                    "شوّحي السجق في طاسة سخنة بدون دهون لحد ما ينزل دهونه ويتحمر.",
+                    "ضيفي البصل والثوم والفلفل وقلّبي 3 دقايق.",
+                    "انزلي بالطماطم المتقطعة وسيبيهم يتسبكوا مع بعض 5 دقايق."
+                ],
+                substitutes: [
+                    "مفيش فلفل ألوان؟ فلفل أخضر رومي عادي مع رشة بابريكا."
+                ]
+            },
+            {
+                name: "كبدة بالردة مقلية مقرمشة زي المطاعم",
+                emoji: "🥩",
+                category: "كبدة وسجق",
+                moods: ["سريع 20 دقيقة", "أكلة بيتي وعزومات"],
+                prepTime: 20,
+                ingredients: ["نصف كيلو كبدة شرائح رفيعة", "ردة ناعمة ومعلقتين دقيق", "ثوم مفروم وكمون وليمون", "زيت للتحمير"],
+                steps: [
+                    "تبّلي شرائح الكبدة بمية بصل وثوم وكمون وليمون وملح وفلفل.",
+                    "اخلطي الردة مع الدقيق ورشة كمون وغطي بيها شرائح الكبدة كويس.",
+                    "اقليها في زيت سخن دقيقة ونص على كل وش عشان متنشفش."
+                ],
+                substitutes: [
+                    "مفيش ردة؟ بقسماط ناعم مخلوط بدقيق وكمون."
+                ]
+            },
+
+            // --- سمك وبحريات (Seafood - 3 dishes) ---
+            {
+                name: "سمك بلطي مقلي مقرمش بتتبيلة الثوم والكمون",
+                emoji: "🐟",
+                category: "سمك وبحريات",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 35,
+                ingredients: ["كيلو ونص سمك بلطي متنضف", "ثوم وكمون وكزبرة وليمون", "دقيق ومعلقة نشا للقرمشة", "زيت للقلي"],
+                steps: [
+                    "تبّلي السمك من جوه وبره بالثوم والكمون والليمون واعملي فيه فتحات.",
+                    "عفّري السمك بالدقيق المخلوط بالنشا والكركم.",
+                    "اقليه في زيت سخن غزير لحد ما يبقى ذهبي ومقرمش."
+                ],
+                substitutes: [
+                    "مش حابة القلي؟ اعمليه مشوي بالردة على صاجة أو في الفرن بالخضار."
+                ]
+            },
+            {
+                name: "صينية سمك ماكريل سنجاري في الفرن",
+                emoji: "🐟",
+                category: "سمك وبحريات",
+                moods: ["دايت وصحي", "أكلة بيتي وعزومات"],
+                prepTime: 35,
+                ingredients: ["كيلو سمك ماكريل مفتوح سنجاري", "طماطم وبصل وفلفل وجزر مبشور", "كرفس وبقدونس وثوم وكمون", "عصير ليمون وزيت"],
+                steps: [
+                    "تبّلي السمك المفتوح بالثوم والكمون والليمون والملح.",
+                    "اخلطي الخضار المفروم مع الكرفس وعصير الليمون ومعلقة زيت وافرديه فوق السمك.",
+                    "دخليه فرن حامي 25 دقيقة لحد ما السمك يستوي والوش يتحمر."
+                ],
+                substitutes: [
+                    "مفيش كرفس؟ كزبرة خضراء وشبت بيدوا ريحة هايلة للسمك."
+                ]
+            },
+            {
+                name: "طاجن جمبري بالصلصة والثوم والفلفل في الفرن",
+                emoji: "🍤",
+                category: "سمك وبحريات",
+                moods: ["أكلة بيتي وعزومات", "سريع 20 دقيقة"],
+                prepTime: 25,
+                ingredients: ["نصف كيلو جمبري وسط مقشر", "بصل وطماطم وفلفل ألوان", "ثوم مفروم وكمون وكزبرة", "شرائح ليمون"],
+                steps: [
+                    "شوّحي البصل والثوم والفلفل في معلقة زيت وزبدة.",
+                    "ضيفي الطماطم والتوابل يتسبكوا 5 دقايق، وبعدين انزلي بالجمبري.",
+                    "انقليه في طاجن فخار ودخليه الفرن 10 دقايق فقط عشان الجمبري ميشدش."
+                ],
+                substitutes: [
+                    "الجمبري بقشره؟ افتحي ضهره وشيلي الكيس الرملي واشويه بالزبدة والثوم والليمون."
+                ]
+            },
+
+            // --- بدون لحوم واقتصادي (Meatless & Budget - 3 dishes) ---
+            {
+                name: "كشري إسكندراني (عدس أصفر وأرز) بالبيض المدحرج",
+                emoji: "🍚",
+                category: "بدون لحوم واقتصادي",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر", "أكلة بيتي وعزومات"],
+                prepTime: 25,
+                ingredients: ["كوب أرز مصري", "كوب عدس أصفر مغسول", "بصلة مفرومة وكمون وملح", "4 بيضات مسلوقة"],
+                steps: [
+                    "شوّحي البصلة في معلقة سمنة وزيت لحد ما تصفر.",
+                    "انزلي بالأرز والعدس الأصفر والكمون والملح وقلبيهم دقيقتين.",
+                    "غطيهم بمية مغلية وسيبيه يتشرب، ودحرجي البيض في معلقة سمنة."
+                ],
+                substitutes: [
+                    "مفيش بيض؟ بطاطس محمرة أو مسلوقة بالكمون مع طماطم مخللة."
+                ]
+            },
+            {
+                name: "عجة مصرية بالخضرة والبصل في الفرن",
+                emoji: "🥧",
+                category: "بدون لحوم واقتصادي",
+                moods: ["اقتصادي آخر الشهر", "أكلة بيتي وعزومات"],
+                prepTime: 30,
+                ingredients: ["5 بيضات", "بصلتين مفرومين متشوحين", "بقدونس وشبت وكزبرة", "3 معالق دقيق ورشة بيكنج بودر"],
+                steps: [
+                    "شوّحي البصل المفروم في زيت لحد ما يدبل ويبرد شوية.",
+                    "اضربي البيض مع الدقيق والبيكنج بودر والكمون والملح والفلفل، وضيفي الخضرة والبصل.",
+                    "صبي الخليط في صينية مدهونة زيت ودخليها الفرن 20 دقيقة لحد ما تنفش وتتحمر."
+                ],
+                substitutes: [
+                    "عايزة تزودي قيمتها؟ قطّعي طماطم وفلفل رومي مكعبات صغيرة جوه الخليط."
+                ]
+            },
+            {
+                name: "شوربة عدس أصفر بالشعرية والخضار",
+                emoji: "🥣",
+                category: "بدون لحوم واقتصادي",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر", "دايت وصحي"],
+                prepTime: 25,
+                ingredients: ["كوب عدس أصفر مغسول", "جزرة وبطاطساية وطماطماية وبصلة", "فصين ثوم وكمون", "نصف كوب شعرية محمرة"],
+                steps: [
+                    "اسلقي العدس مع الخضار المتقطع والثوم لحد ما يستووا تماماً.",
+                    "اضربيهم في الخلاط أو الهاند بلندر وارجعيهم على النار.",
+                    "حمّري الشعرية في معلقة سمنة وطشّيها على العدس تغلي 5 دقايق."
+                ],
+                substitutes: [
+                    "عايزاها دايت بدون شعرية؟ استغني عن الشعرية والسمنة واكتفي بعصرة ليمون وكمون."
+                ]
+            },
+
+            // --- مكرونات ومعجنات (Pasta & Bakes - 3 dishes) ---
+            {
+                name: "صينية مكرونة بالبشاميل واللحمة المفرومة",
+                emoji: "🍝",
+                category: "مكرونات ومعجنات",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 50,
+                ingredients: ["كيسين مكرونة قلم", "نصف كيلو لحمة مفرومة معصجة", "لتر حليب و4 معالق دقيق وزبدة", "جبنة موتزاريلا أو رومي للوش"],
+                steps: [
+                    "اسلقي المكرونة 3/4 سوا، وعصّجي اللحمة المفرومة بالبصل والبهارات.",
+                    "اعملي البشاميل بتشويح الدقيق في الزبدة والنزول بالحليب البارد مع التقليب المستمر.",
+                    "رصّي نص المكرونة بالبشاميل، ثم اللحمة، ثم باقي المكرونة وطبقة البشاميل والجبنة ودخليها الفرن نص ساعة."
+                ],
+                substitutes: [
+                    "مفيش لحمة مفرومة؟ اعمليها نجرسكو بقطع الفراخ والمشروم والزيتون!"
+                ]
+            },
+            {
+                name: "مكرونة بالوايت صوص والفراخ (ألفريدو)",
+                emoji: "🍝",
+                category: "مكرونات ومعجنات",
+                moods: ["سريع 20 دقيقة"],
+                prepTime: 20,
+                ingredients: ["كيس مكرونة بيني أو فيتوتشيني", "ربع كيلو صدور فراخ مكعبات", "كوبين حليب ومعلقة دقيق وزبدة", "جبنة رومي أو مثلثات وزعتر"],
+                steps: [
+                    "شوّحي قطع الفراخ في الزبدة مع ملح وفلفل وزعتر وشيليها.",
+                    "في نفس الطاسة قلبي الدقيق مع الزبدة وانزلي بالحليب والجبنة ونص كوباية من مية سلق المكرونة.",
+                    "نزّلي المكرونة المسلوقة والفراخ في الصوص وقلّبي دقيقتين."
+                ],
+                substitutes: [
+                    "مفيش كريمة طبخ؟ الحليب مع معلقة قشطة أو قطعتين جبنة مثلثات بيدي نفس القوام الكريمي."
+                ]
+            },
+            {
+                name: "صينية جلاش باللحمة المفرومة مقرمش من بره وطري من جوه",
+                emoji: "🥧",
+                category: "مكرونات ومعجنات",
+                moods: ["أكلة بيتي وعزومات"],
+                prepTime: 35,
+                ingredients: ["لفة جلاش طازة", "ربع كيلو لحمة مفرومة معصجة", "سمنة سايحة للتوريق", "كوب حليب وبيضة للتشريبة"],
+                steps: [
+                    "رصّي نص ورقات الجلاش في صينية مع مسحة سمنة بين كل ورقتين.",
+                    "افردي اللحمة المعصجة وكملي باقي ورقات الجلاش وقطّعيها مربعات.",
+                    "اسقيها بكوب الحليب المضروب مع البيضة ورشة فلفل أسود ودخليها الفرن 25 دقيقة."
+                ],
+                substitutes: [
+                    "مفيش لحمة مفرومة؟ احشيه ميكس جبن مع فلفل وزيتون وبسطرمة."
+                ]
+            },
+
+            // --- نواشف وفطار وعشاء (Light & Leftovers - 2 dishes) ---
+            {
+                name: "شكشوكة مصرية بالبيض والجبنة",
+                emoji: "🍳",
+                category: "نواشف وفطار وعشاء",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 15,
+                ingredients: ["5 بيضات", "طماطم وبصل وفلفل رومي", "جبنة رومي أو فيتا", "عيش بلدي طازة"],
+                steps: [
+                    "شوّحي البصل والفلفل والطماطم المتقطعة لحد ما يتسبكوا.",
+                    "اكسري البيض فوقهم ورشي ملح وفلفل وكمون ورشة جبنة وغطي الطاسة 4 دقايق.",
+                    "قدميها سخنة مع العيش البلدي والبطاطس."
+                ],
+                substitutes: [
+                    "عندك بواقي بسطرمة أو سوسيس؟ شوّحيها مع البصل في الأول بتدي طعم خطير."
+                ]
+            },
+            {
+                name: "كاساديا بواقي الفراخ والجبنة السايحة",
+                emoji: "🌮",
+                category: "نواشف وفطار وعشاء",
+                moods: ["سريع 20 دقيقة", "اقتصادي آخر الشهر"],
+                prepTime: 15,
+                ingredients: ["بواقي فراخ مسلوقة أو مشوية منسلة", "عيش تورتيلا أو شامي", "جبنة موتزاريلا وفلفل ألوان", "معلقة صوص باربكيو أو كاتشب"],
+                steps: [
+                    "شوّحي بواقي الفراخ المنسلة مع الفلفل ومعلقة الكاتشب دقيقة واحدة.",
+                    "افردي الخليط والجبنة على نص الرغيف واطويه نصين.",
+                    "حمصيه على الجريل أو في طاسة ناشفة دقيقتين على كل وش."
+                ],
+                substitutes: [
+                    "مفيش عيش تورتيلا؟ عيش بلدي خفيف أو عيش شامي بيتحمص ويبقى تحفة!"
+                ]
+            }
+        ]; // 50 Base Dishes x 20 Variations = 1,000 Meals (#1 to #1000)
+
+        const SIDE_DISHES = {
+            "فراخ": ["أرز بالشعرية مفلفل", "أرز بسمتي بالخلطة", "مكرونة محمرة بالصلصة", "بطاطس ودجز متبلة في الفرن", "أرز حبة وحبة"],
+            "لحمة": ["أرز بالشعرية مفلفل", "أرز أبيض مفلفل", "مكرونة بالصلصة الحمراء", "عيش بلدي طازة وبطاطس محمرة", "أرز معمر في الفرن"],
+            "الأكل الحرش": ["عيش بلدي سخن وبطاطس محمرة", "مخلل مشكل وباذنجان مخلل بالدقة", "أرز أبيض بالشعرية", "طحينة بالثوم والكمون والليمون", "بصل أخضر وجرجير طازة"],
+            "السلطات والمقبلات": ["عيش محمص أو عيش بلدي طازة", "بطاطس محمرة أو ودجز", "مخلل زيتون وليمون معصفر", "طحينة بالليمون والكمون"],
+            "وجبات الإطعام": ["أرز بسمتي أو أرز بالشعرية في علبة محكمة", "أرز حبة وحبة أو أرز معمر", "بطاطس محمرة أو ودجز متبلة", "خضار سوتيه أو بسلة وجزر", "مكرونة بالصلصة أو أرز بالخلطة"],
+            "كبدة وسجق": ["مكرونة بالصلصة الحمراء", "أرز بالشعرية مفلفل", "عيش فينو أو عيش بلدي طازة", "بطاطس محمرة مقرمشة"],
+            "سمك وبحريات": ["أرز صيادية بالبصل المكرمل", "أرز أبيض مفلفل", "بطاطس محمرة", "عيش بلدي وطحينة"],
+            "بدون لحوم واقتصادي": ["باذنجان مخلل بالدقة وبطاطس محمرة", "عيش بلدي طازة ومخلل مشكل", "أرز أبيض مفلفل", "طماطم مخللة بالثوم والكمون"],
+            "مكرونات ومعجنات": ["بطاطس محمرة أو ودجز", "خبز بالثوم والزبدة", "مخلل مشكل وزيتون", "شوربة لسان عصفور سخنة"],
+            "نواشف وفطار وعشاء": ["عيش بلدي سخن وبطاطس محمرة", "فول بالزيت الحار والليمون", "جبنة قريش بالطماطم وزيت الزيتون", "عيش توست محمص"]
+        };
+
+        const SALAD_OPTIONS = {
+            "فراخ": ["سلطة بلدي بالليمون والكمون", "سلطة زبادي بالنعناع والخيار", "سلطة كول سلو كريمي", "سلطة طحينة بالثوم"],
+            "لحمة": ["سلطة بلدي بالبقدونس والخل", "سلطة طحينة بالليمون", "باذنجان مخلل بالدقة", "سلطة خضراء بالجرجير"],
+            "الأكل الحرش": ["سلطة بلدي مشطشطة بمية السلطة", "باذنجان مخلل بالدقة والثوم", "طماطم مخللة بالكمون والخل", "سلطة طحينة بالليمون والكمون"],
+            "السلطات والمقبلات": ["سلطة زبادي بالخيار والنعناع", "باذنجان مخلل بالدقة", "سلطة بلدي بالليمون والكمون", "مخلل مشكل وليمون معصفر"],
+            "وجبات الإطعام": ["سلطة طحينة ومخلل مشكل + عيش وبلح أو كيك", "مخلل وطماطم متبلة + عيش وفاكهة", "طحينة وخيار مخلل + تمر أو حلو بسيط", "مخلل بلدي وعيش طازة + حلو بسيط"],
+            "كبدة وسجق": ["سلطة طحينة بالثوم والليمون", "سلطة بلدي بالخل والشطة", "طماطم مخللة بالكمون", "مخلل مشكل بلدي"],
+            "سمك وبحريات": ["سلطة خضراء بالليمون والشبت", "سلطة طحينة بالكمون والليمون", "سلطة بابا غنوج مشوي", "سلطة جرجير وبصل أحمر"],
+            "بدون لحوم واقتصادي": ["سلطة بلدي بالليمون والكمون", "باذنجان مخلل بالدقة", "سلطة طماطم بالبصل والسماق", "جرجير وبصل أخضر فريش"],
+            "مكرونات ومعجنات": ["سلطة خضراء بالخس والخيار", "سلطة طماطم بالريحان والزيتون", "سلطة كول سلو", "سلطة بلدي خفيفة"],
+            "نواشف وفطار وعشاء": ["طماطم مخللة وخيار فريش", "جرجير وبصل أخضر", "مخلل مشكل وزيتون", "سلطة خضراء سريعة"]
+        };
+
+        const COOKING_STYLES = [
+            { suffix: "بالطريقة البيتية الأصيلة", badge: "بيتي أصيل", extraTime: 0, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "سريعة التحضير في المقلاة", badge: "سريع في الطاسة", extraTime: -5, extraMood: "سريع 20 دقيقة" },
+            { suffix: "مشوية في الفرن بتتبيلة مميزة", badge: "مشوي في الفرن", extraTime: 10, extraMood: "دايت وصحي" },
+            { suffix: "بطاجن الفخار في الفرن", badge: "طاجن فرن", extraTime: 15, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "بصوص الثوم والليمون والكمون", badge: "ثوم وليمون", extraTime: 0, extraMood: "سريع 20 دقيقة" },
+            { suffix: "بخلطة الأعشاب والتوابل الشرقية", badge: "توابل شرقية", extraTime: 5, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "بلمسة خفيفة ومناسبة للدايت", badge: "خفيف وصحي", extraTime: 0, extraMood: "دايت وصحي" },
+            { suffix: "اقتصادية وموفرة للميزانية", badge: "موفر واقتصادي", extraTime: 0, extraMood: "اقتصادي آخر الشهر" },
+            { suffix: "بصلصة الطماطم المسبكة بالكزبرة", badge: "صلصة مسبكة", extraTime: 5, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "محمرة ومقرمشة على أصولها", badge: "مقرمش", extraTime: 5, extraMood: "سريع 20 دقيقة" },
+            { suffix: "بالتتبيلة المدخنة والبابريكا", badge: "مدخن", extraTime: 5, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "بلمسة الزبدة والسمنة البلدي", badge: "سمنة بلدي", extraTime: 0, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "بالفلفل الألوان والبصل المكرمل", badge: "فلفل وبصل", extraTime: 5, extraMood: "سريع 20 دقيقة" },
+            { suffix: "بطريقة المطاعم الشعبية", badge: "زي المطاعم", extraTime: 0, extraMood: "اقتصادي آخر الشهر" },
+            { suffix: "بصوص الطحينة والليمون", badge: "بالطحينة", extraTime: 0, extraMood: "سريع 20 دقيقة" },
+            { suffix: "بخلطة الكاري والكركم الدافئة", badge: "كاري وكركم", extraTime: 5, extraMood: "دايت وصحي" },
+            { suffix: "مناسبة للعزومات واللمة", badge: "للعزومات", extraTime: 15, extraMood: "أكلة بيتي وعزومات" },
+            { suffix: "خفيفة وسريعة للعشاء أو الغداء", badge: "خفيف وسريع", extraTime: -5, extraMood: "سريع 20 دقيقة" },
+            { suffix: "بتتبيلة الزبادي والخل والبهارات", badge: "تتبيلة زبادي", extraTime: 5, extraMood: "دايت وصحي" },
+            { suffix: "بلمسة الشبت والبقدونس الطازة", badge: "خضرة طازة", extraTime: 0, extraMood: "اقتصادي آخر الشهر" }
+        ];
+
+        function generateLibraryOf1000() {
+            const meals = [];
+            let idCounter = 1;
+            const totalBase = BASE_DISHES.length;
+            const totalStyles = COOKING_STYLES.length;
+
+            for (let sIdx = 0; sIdx < totalStyles; sIdx++) {
+                const style = COOKING_STYLES[sIdx];
+                for (let bIdx = 0; bIdx < totalBase; bIdx++) {
+                    if (idCounter > 1000) break;
+
+                    const base = BASE_DISHES[bIdx];
+                    const sides = SIDE_DISHES[base.category] || ["أرز بالشعرية مفلفل"];
+                    const salads = SALAD_OPTIONS[base.category] || ["سلطة بلدي بالليمون والكمون"];
+
+                    const sideDish = sides[(bIdx + sIdx) % sides.length];
+                    const salad = salads[(bIdx * 2 + sIdx) % salads.length];
+                    const prepTime = Math.max(10, base.prepTime + style.extraTime);
+
+                    const moodsSet = new Set(base.moods);
+                    if (prepTime <= 20) moodsSet.add("سريع 20 دقيقة");
+                    if (style.extraMood) moodsSet.add(style.extraMood);
+
+                    const title = sIdx === 0 ? base.name : `${base.name} (${style.suffix})`;
+
+                    meals.push({
+                        id: idCounter,
+                        title,
+                        emoji: base.emoji,
+                        category: base.category,
+                        styleBadge: style.badge,
+                        moods: Array.from(moodsSet),
+                        prepTime,
+                        sideDish,
+                        salad,
+                        ingredients: [...base.ingredients],
+                        steps: [...base.steps],
+                        substitutes: [...base.substitutes],
+                        isCustom: false
+                    });
+
+                    idCounter++;
+                }
+            }
+            return meals;
+        }
+
+        const GENERATED_MEALS = generateLibraryOf1000();
+
+        const INGREDIENT_CATEGORIES = [
+            { id: "الكل", label: "الكل (1000+)", icon: "🍽️" },
+            { id: "المفضلة", label: "المفضلة ❤️", icon: "❤️" },
+            { id: "فراخ", label: "فراخ", icon: "🍗" },
+            { id: "لحمة", label: "لحمة", icon: "🥩" },
+            { id: "الأكل الحرش", label: "الأكل الحرش 🌶️", icon: "🌶️" },
+            { id: "السلطات والمقبلات", label: "السلطات والمقبلات 🥗", icon: "🥗" },
+            { id: "وجبات الإطعام", label: "وجبات الإطعام 🍱", icon: "🍱" },
+            { id: "كبدة وسجق", label: "كبدة وسجق", icon: "🌭" },
+            { id: "سمك وبحريات", label: "سمك وبحريات", icon: "🐟" },
+            { id: "بدون لحوم واقتصادي", label: "بدون لحوم واقتصادي", icon: "🍆" },
+            { id: "مكرونات ومعجنات", label: "مكرونات ومعجنات", icon: "🍝" },
+            { id: "نواشف وفطار وعشاء", label: "نواشف وفطار وعشاء", icon: "🍳" }
+        ];
+
+        const MOOD_FILTERS = [
+            { id: "الكل", label: "كل الأوقات والمودات", icon: "✨" },
+            { id: "سريع 20 دقيقة", label: "سريع في 20 دقيقة", icon: "⚡" },
+            { id: "اقتصادي آخر الشهر", label: "اقتصادي آخر الشهر", icon: "💰" },
+            { id: "دايت وصحي", label: "دايت وصحي", icon: "🥗" },
+            { id: "أكلة بيتي وعزومات", label: "أكلة بيتي وعزومات", icon: "🏡" }
+        ];
+
+        const WEEK_DAYS = ["السبت", "الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة"];
+        const PAGE_SIZE = 24;
+
+        // =========================================================================
+        // 4. APPLICATION STATE & STORAGE
+        // =========================================================================
+        const STORAGE_KEYS = {
+            shopping: "matbakhna_1000_shopping_v1",
+            week: "matbakhna_1000_week_v1",
+            customRecipes: "matbakhna_1000_custom_recipes_v1",
+            favorites: "matbakhna_1000_favorites_v1",
+            ratings: "matbakhna_1000_ratings_v1",
+            familySize: "matbakhna_1000_family_size_v1",
+            darkMode: "matbakhna_1000_dark_mode_v1",
+            recent: "matbakhna_1000_recent_v1"
+        };
+
+        const state = {
+            activeTab: "discover",
+            selectedCategory: "الكل",
+            selectedMood: "الكل",
+            searchQuery: "",
+            visibleCount: PAGE_SIZE,
+            filteredMeals: [],
+            mealToAssignId: null,
+            currentModalMealId: null,
+            familySize: Math.min(10, Math.max(1, Number(SafeStorage.get(STORAGE_KEYS.familySize, 4)) || 4)),
+            darkMode: Boolean(SafeStorage.get(STORAGE_KEYS.darkMode, false)),
+            customRecipes: SafeStorage.get(STORAGE_KEYS.customRecipes, []),
+            favorites: SafeStorage.get(STORAGE_KEYS.favorites, []),
+            ratings: SafeStorage.get(STORAGE_KEYS.ratings, {}),
+            recentIds: SafeStorage.get(STORAGE_KEYS.recent, []),
+            shoppingList: SafeStorage.get(STORAGE_KEYS.shopping, [
+                { id: "init-1", text: "فرخة بلدي أو أوراك (حسب حجم الأسرة)", checked: false },
+                { id: "init-2", text: "طماطم وبصل وبطاطس", checked: false },
+                { id: "init-3", text: "أرز بالشعرية وليمون وبهارات", checked: false }
+            ]),
+            weekPlan: SafeStorage.get(STORAGE_KEYS.week, {
+                "السبت": null,
+                "الأحد": null,
+                "الاثنين": null,
+                "الثلاثاء": null,
+                "الأربعاء": null,
+                "الخميس": null,
+                "الجمعة": null
+            })
+        };
+
+        // Kitchen Timer State
+        const timerState = {
+            remainingSeconds: 20 * 60,
+            totalSeconds: 20 * 60,
+            intervalId: null,
+            running: false
+        };
+
+        function getAllMeals() {
+            return [...state.customRecipes, ...GENERATED_MEALS];
+        }
+
+        function getMealById(id) {
+            const numId = Number(id);
+            return getAllMeals().find(m => m.id === numId) || null;
+        }
+
+        // =========================================================================
+        // 5. FAMILY SIZE SCALING HELPER (1 to 10 Persons, Base = 4)
+        // =========================================================================
+        function getFamilyMultiplier() {
+            return state.familySize / 4;
+        }
+
+        function formatScaledNumber(num) {
+            const rounded = Math.round(num * 10) / 10;
+            if (Math.abs(rounded - Math.round(rounded)) < 0.05) {
+                return String(Math.round(rounded));
+            }
+            const fracMap = { 0.5: "½", 0.25: "¼", 0.75: "¾" };
+            const whole = Math.floor(rounded);
+            const dec = Math.round((rounded - whole) * 100) / 100;
+            if (fracMap[dec]) {
+                return whole > 0 ? `${whole} و${fracMap[dec]}` : fracMap[dec];
+            }
+            return String(rounded);
+        }
+
+        function scaleIngredientText(ingredientStr) {
+            const mult = getFamilyMultiplier();
+            if (Math.abs(mult - 1) < 0.001) return ingredientStr;
+
+            const arabicWordNums = {
+                "واحد": 1, "واحدة": 1,
+                "اتنين": 2, "اثنين": 2, "اثنتين": 2,
+                "تلاتة": 3, "ثلاثة": 3,
+                "اربعة": 4, "أربعة": 4,
+                "خمسة": 5,
+                "ستة": 6
+            };
+
+            let replaced = false;
+            let result = ingredientStr.replace(/(^|\s)(\d+(?:[.,]\d+)?)/g, (match, prefix, numStr) => {
+                if (replaced) return match;
+                const val = parseFloat(numStr.replace(",", "."));
+                if (isNaN(val) || val <= 0) return match;
+                replaced = true;
+                return `${prefix}${formatScaledNumber(val * mult)}`;
+            });
+
+            if (!replaced) {
+                const norm = normalizeArabic(ingredientStr);
+                for (const [word, val] of Object.entries(arabicWordNums)) {
+                    if (norm.startsWith(word + " ") || norm.includes(" " + word + " ")) {
+                        result = `${ingredientStr} (×${formatScaledNumber(mult)} لـ ${state.familySize} أفراد)`;
+                        replaced = true;
+                        break;
+                    }
+                }
+            }
+
+            if (!replaced) {
+                result = `${ingredientStr} (كمية لـ ${state.familySize} أفراد)`;
+            }
+
+            return result;
+        }
+
+        // =========================================================================
+        // 6. TOAST NOTIFICATION & AUDIO ALERT
+        // =========================================================================
+        function showToast(message, type = "success") {
+            const container = document.getElementById("toastContainer");
+            if (!container) return;
+
+            const toast = document.createElement("div");
+            const colorClass =
+                type === "error" ? "bg-red-600 text-white" :
+                type === "info" ? "bg-stone-800 text-white" :
+                "bg-olive-700 text-white";
+
+            toast.className = `${colorClass} px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-bold flex items-center gap-2.5 card-animate pointer-events-auto`;
+            const icon = type === "error" ? "fa-circle-exclamation" : type === "info" ? "fa-circle-info" : "fa-circle-check";
+            toast.innerHTML = `<i class="fa-solid ${icon} text-base shrink-0"></i><span>${message}</span>`;
+
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = "0";
+                toast.style.transform = "translateY(8px)";
+                toast.style.transition = "all 0.25s ease";
+                setTimeout(() => toast.remove(), 260);
+            }, 2800);
+        }
+
+        function playTimerBeep() {
+            try {
+                const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                if (!AudioCtx) return;
+                const ctx = new AudioCtx();
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.type = "triangle";
+                osc.frequency.setValueAtTime(880, ctx.currentTime);
+                gain.gain.setValueAtTime(0.2, ctx.currentTime);
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.start();
+                osc.stop(ctx.currentTime + 0.6);
+            } catch (e) {
+                // Audio fallback ignored silently
+            }
+        }
+
+        // =========================================================================
+        // 7. DARK MODE, FAVORITES, RATINGS & RECENT HISTORY
+        // =========================================================================
+        function applyDarkMode() {
+            document.body.classList.toggle("dark-mode", state.darkMode);
+            const icon = document.getElementById("themeIcon");
+            if (icon) {
+                icon.className = state.darkMode ? "fa-solid fa-sun text-saffron-400" : "fa-solid fa-moon";
+            }
+        }
+
+        function toggleDarkMode() {
+            state.darkMode = !state.darkMode;
+            SafeStorage.set(STORAGE_KEYS.darkMode, state.darkMode);
+            applyDarkMode();
+            showToast(state.darkMode ? "تم تفعيل الوضع الليلي الدافئ 🌙" : "تم تفعيل الوضع النهاري ☀️", "info");
+        }
+
+        function isFavorite(mealId) {
+            return state.favorites.includes(Number(mealId));
+        }
+
+        function toggleFavorite(mealId, event = null) {
+            if (event) event.stopPropagation();
+            const numId = Number(mealId);
+            const idx = state.favorites.indexOf(numId);
+            if (idx > -1) {
+                state.favorites.splice(idx, 1);
+                showToast("تمت الإزالة من المفضلة", "info");
+            } else {
+                state.favorites.push(numId);
+                showToast("تمت الإضافة إلى المفضلة ❤️");
+            }
+            SafeStorage.set(STORAGE_KEYS.favorites, state.favorites);
+            updateBadges();
+
+            if (state.selectedCategory === "المفضلة") {
+                applyFilters(false);
+            } else {
+                renderMealsGrid();
+            }
+
+            if (state.currentModalMealId === numId) {
+                updateModalFavButton(numId);
+            }
+        }
+
+        function setMealRating(mealId, rating) {
+            const numId = Number(mealId);
+            state.ratings[numId] = Number(rating);
+            SafeStorage.set(STORAGE_KEYS.ratings, state.ratings);
+            showToast(`تم تقييم الوجبة بـ ${rating} نجوم ⭐`);
+            openMealModal(numId, false);
+        }
+
+        function addToRecentHistory(mealId) {
+            const numId = Number(mealId);
+            state.recentIds = [numId, ...state.recentIds.filter(id => id !== numId)].slice(0, 8);
+            SafeStorage.set(STORAGE_KEYS.recent, state.recentIds);
+            renderRecentHistory();
+        }
+
+        function clearRecentHistory() {
+            state.recentIds = [];
+            SafeStorage.set(STORAGE_KEYS.recent, []);
+            renderRecentHistory();
+            showToast("تم مسح سجل المشاهدة", "info");
+        }
+
+        function renderRecentHistory() {
+            const section = document.getElementById("recentHistorySection");
+            const list = document.getElementById("recentHistoryList");
+            if (!section || !list) return;
+
+            const meals = state.recentIds.map(id => getMealById(id)).filter(Boolean);
+            if (meals.length === 0) {
+                section.classList.add("hidden");
+                return;
+            }
+
+            section.classList.remove("hidden");
+            list.innerHTML = meals.map(meal => `
+                <button type="button" onclick="openMealModal(${meal.id})" class="flex items-center gap-2 px-3.5 py-2 rounded-2xl bg-cream-50 hover:bg-cream-100 border border-cream-200 text-right shrink-0 transition active:scale-95">
+                    <span class="text-lg">${meal.emoji}</span>
+                    <div class="max-w-[170px]">
+                        <div class="text-xs font-extrabold text-stone-800 truncate">${meal.title}</div>
+                        <div class="text-[10px] font-bold text-terracotta-600">#${meal.id} • ${meal.category}</div>
+                    </div>
+                </button>
+            `).join("");
+        }
+
+        // =========================================================================
+        // 8. FAMILY SIZE CONTROLS (1 TO 10 PERSONS)
+        // =========================================================================
+        function renderFamilyQuickButtons() {
+            const container = document.getElementById("familyQuickButtons");
+            if (!container) return;
+            const quickSizes = [2, 4, 6, 8, 10];
+            container.innerHTML = quickSizes.map(size => {
+                const active = state.familySize === size;
+                return `
+                    <button type="button" onclick="setFamilySize(${size})" class="px-2.5 py-1.5 rounded-xl text-xs font-black transition ${
+                        active
+                            ? "bg-terracotta-500 text-white shadow-xs"
+                            : "bg-white hover:bg-cream-100 text-stone-700 border border-cream-300"
+                    }">${size}</button>
+                `;
+            }).join("");
+        }
+
+        function updateFamilyUI() {
+            const label = document.getElementById("familySizeLabel");
+            const badge = document.getElementById("familyMultiplierBadge");
+            const customInput = document.getElementById("familyCustomInput");
+
+            if (label) {
+                label.textContent = state.familySize === 1 ? "فرد واحد" : state.familySize === 2 ? "فردان" : `${state.familySize} أفراد`;
+            }
+            if (badge) {
+                const mult = getFamilyMultiplier();
+                badge.textContent = Math.abs(mult - 1) < 0.001
+                    ? "(الكمية الأصلية)"
+                    : `(مضاعف ×${formatScaledNumber(mult)})`;
+            }
+            if (customInput) {
+                customInput.value = state.familySize;
+            }
+            renderFamilyQuickButtons();
+        }
+
+        function setFamilySize(val) {
+            const parsed = parseInt(val, 10);
+            if (isNaN(parsed)) return;
+            const clamped = Math.min(10, Math.max(1, parsed));
+            if (clamped === state.familySize) return;
+            state.familySize = clamped;
+            SafeStorage.set(STORAGE_KEYS.familySize, state.familySize);
+            updateFamilyUI();
+            renderMealsGrid();
+            if (state.currentModalMealId) {
+                openMealModal(state.currentModalMealId, false);
+            }
+        }
+
+        function stepFamilySize(delta) {
+            setFamilySize(state.familySize + delta);
+        }
+
+        // =========================================================================
+        // 9. RENDERING FILTERS, SEARCH & PAGINATED MEALS
+        // =========================================================================
+        function renderFilterButtons() {
+            const ingContainer = document.getElementById("ingredientFilters");
+            const moodContainer = document.getElementById("moodFilters");
+
+            if (ingContainer) {
+                ingContainer.innerHTML = INGREDIENT_CATEGORIES.map(cat => {
+                    const isActive = state.selectedCategory === cat.id;
+                    return `
+                        <button
+                            type="button"
+                            onclick="selectCategory('${cat.id.replace(/'/g, "\\'")}')"
+                            class="flex items-center gap-1.5 px-4 py-2 rounded-2xl text-xs sm:text-sm font-extrabold whitespace-nowrap transition shrink-0 active:scale-95 ${
+                                isActive
+                                    ? "bg-terracotta-500 text-white shadow-sm"
+                                    : "bg-cream-50 hover:bg-cream-100 text-stone-700 border border-cream-200"
+                            }"
+                        >
+                            <span>${cat.icon}</span>
+                            <span>${cat.label}</span>
+                        </button>
+                    `;
+                }).join("");
+            }
+
+            if (moodContainer) {
+                moodContainer.innerHTML = MOOD_FILTERS.map(mood => {
+                    const isActive = state.selectedMood === mood.id;
+                    return `
+                        <button
+                            type="button"
+                            onclick="selectMood('${mood.id.replace(/'/g, "\\'")}')"
+                            class="flex items-center gap-1.5 px-4 py-2 rounded-2xl text-xs sm:text-sm font-bold whitespace-nowrap transition shrink-0 active:scale-95 ${
+                                isActive
+                                    ? "bg-olive-600 text-white shadow-sm"
+                                    : "bg-cream-50 hover:bg-cream-100 text-stone-700 border border-cream-200"
+                            }"
+                        >
+                            <span>${mood.icon}</span>
+                            <span>${mood.label}</span>
+                        </button>
+                    `;
+                }).join("");
+            }
+
+            const resetBtn = document.getElementById("resetFilterBtn");
+            if (resetBtn) {
+                const hasFilter = state.selectedCategory !== "الكل" || state.selectedMood !== "الكل" || state.searchQuery.trim() !== "";
+                resetBtn.classList.toggle("hidden", !hasFilter);
+            }
+        }
+
+        function selectCategory(categoryId) {
+            state.selectedCategory = categoryId;
+            applyFilters(true);
+        }
+
+        function selectMood(moodId) {
+            state.selectedMood = moodId;
+            applyFilters(true);
+        }
+
+        function handleSearch(val) {
+            state.searchQuery = val || "";
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (clearBtn) {
+                clearBtn.classList.toggle("hidden", state.searchQuery.trim() === "");
+            }
+            applyFilters(true);
+        }
+
+        function clearSearchInput() {
+            const input = document.getElementById("searchInput");
+            if (input) input.value = "";
+            handleSearch("");
+        }
+
+        function resetFilters() {
+            state.selectedCategory = "الكل";
+            state.selectedMood = "الكل";
+            state.searchQuery = "";
+            const input = document.getElementById("searchInput");
+            if (input) input.value = "";
+            const clearBtn = document.getElementById("clearSearchBtn");
+            if (clearBtn) clearBtn.classList.add("hidden");
+            applyFilters(true);
+        }
+
+        function applyFilters(resetPagination = true) {
+            if (resetPagination) {
+                state.visibleCount = PAGE_SIZE;
+            }
+
+            const normalizedQuery = normalizeArabic(state.searchQuery);
+            const allMeals = getAllMeals();
+
+            state.filteredMeals = allMeals.filter(meal => {
+                if (state.selectedCategory === "المفضلة") {
+                    if (!isFavorite(meal.id)) return false;
+                } else if (state.selectedCategory !== "الكل") {
+                    if (meal.category !== state.selectedCategory) return false;
+                }
+
+                if (state.selectedMood !== "الكل") {
+                    if (!Array.isArray(meal.moods) || !meal.moods.includes(state.selectedMood)) {
+                        return false;
+                    }
+                }
+
+                if (normalizedQuery) {
+                    const searchableBlob = normalizeArabic([
+                        meal.title,
+                        meal.category,
+                        meal.styleBadge,
+                        meal.sideDish,
+                        meal.salad,
+                        ...(meal.ingredients || []),
+                        ...(meal.moods || []),
+                        `#${meal.id}`
+                    ].join(" "));
+
+                    if (!searchableBlob.includes(normalizedQuery)) {
+                        return false;
+                    }
+                }
+
+                return true;
+            });
+
+            renderFilterButtons();
+            updateResultsCounter(allMeals.length);
+            renderMealsGrid();
+        }
+
+        function updateResultsCounter(totalCount = getAllMeals().length) {
+            const totalBadge = document.getElementById("totalLibraryBadge");
+            const favBadge = document.getElementById("favoritesCountBadge");
+            const resultsBadge = document.getElementById("resultsCountBadge");
+            const rangeText = document.getElementById("showingRangeText");
+
+            const matchedCount = state.filteredMeals.length;
+            const shownEnd = Math.min(state.visibleCount, matchedCount);
+
+            if (totalBadge) totalBadge.textContent = `الإجمالي: ${totalCount.toLocaleString("en-US")} وجبة`;
+            if (favBadge) favBadge.textContent = `المفضلة: ${state.favorites.length} ❤️`;
+            if (resultsBadge) resultsBadge.textContent = `المطابق: ${matchedCount.toLocaleString("en-US")} وجبة`;
+
+            if (rangeText) {
+                if (matchedCount === 0) {
+                    rangeText.textContent = "لا توجد وجبات مطابقة";
+                } else {
+                    rangeText.textContent = `يتم عرض 1 - ${shownEnd.toLocaleString("en-US")} من أصل ${matchedCount.toLocaleString("en-US")} وجبة`;
+                }
+            }
+        }
+
+        function renderMealsGrid() {
+            const grid = document.getElementById("mealsGrid");
+            const paginationContainer = document.getElementById("paginationContainer");
+            const loadMoreText = document.getElementById("loadMoreText");
+            const paginationProgress = document.getElementById("paginationProgress");
+            if (!grid) return;
+
+            const totalMatched = state.filteredMeals.length;
+            const visibleMeals = state.filteredMeals.slice(0, state.visibleCount);
+
+            if (visibleMeals.length === 0) {
+                grid.innerHTML = `
+                    <div class="col-span-full bg-white rounded-3xl p-10 text-center border border-cream-200 shadow-2xs">
+                        <div class="text-5xl mb-3">🍽️</div>
+                        <h3 class="text-xl font-black text-stone-800 mb-1">مفيش وجبة مطابقة للبحث ده حالياً</h3>
+                        <p class="text-sm text-stone-500 font-tajawal mb-5">جرّبي كلمة تانية في البحث أو اعملي إعادة ضبط للفلاتر عشان تشوفي كل الـ 1,000 وجبة.</p>
+                        <button type="button" onclick="resetFilters()" class="px-6 py-2.5 rounded-2xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-bold text-sm transition">
+                            عرض كل الوجبات ↺
+                        </button>
+                    </div>
+                `;
+                if (paginationContainer) paginationContainer.classList.add("hidden");
+                return;
+            }
+
+            grid.innerHTML = visibleMeals.map(meal => {
+                const fav = isFavorite(meal.id);
+                const rating = state.ratings[meal.id] || 0;
+                const customBadge = meal.isCustom
+                    ? `<span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-saffron-400/25 text-stone-900 border border-saffron-500/40">وصفة من إضافتك ✍️</span>`
+                    : `<span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-cream-100 text-stone-600">#${meal.id}</span>`;
+
+                return `
+                    <article onclick="openMealModal(${meal.id})" class="bg-white rounded-3xl border border-cream-200 hover:border-terracotta-400 shadow-2xs hover:shadow-md transition p-5 flex flex-col justify-between cursor-pointer card-animate group">
+                        <div>
+                            <!-- Top Meta Row -->
+                            <div class="flex items-start justify-between gap-2 mb-3">
+                                <div class="flex items-center gap-2.5">
+                                    <span class="w-12 h-12 rounded-2xl bg-cream-100 group-hover:bg-terracotta-500/10 flex items-center justify-center text-2xl shrink-0 transition">
+                                        ${meal.emoji}
+                                    </span>
+                                    <div>
+                                        <div class="flex items-center flex-wrap gap-1.5 mb-1">
+                                            ${customBadge}
+                                            <span class="text-[11px] font-extrabold px-2.5 py-0.5 rounded-full bg-olive-50 text-olive-700 border border-olive-200">${meal.category}</span>
+                                        </div>
+                                        <span class="text-xs font-bold text-stone-500 flex items-center gap-1">
+                                            <i class="fa-regular fa-clock text-terracotta-500"></i>
+                                            <span>${meal.prepTime} دقيقة</span>
+                                            ${rating > 0 ? `<span class="mr-2 text-saffron-500 font-extrabold">★ ${rating}/5</span>` : ""}
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <div class="flex items-center gap-1">
+                                    <button type="button" onclick="toggleFavorite(${meal.id}, event)" aria-label="المفضلة" class="w-9 h-9 rounded-xl ${fav ? "bg-rose-500/15 text-rose-600" : "bg-cream-50 hover:bg-rose-50 text-stone-400 hover:text-rose-500"} flex items-center justify-center transition">
+                                        <i class="${fav ? "fa-solid" : "fa-regular"} fa-heart"></i>
+                                    </button>
+                                    ${meal.isCustom ? `
+                                        <button type="button" onclick="deleteCustomRecipe(${meal.id}, event)" title="حذف الوصفة" aria-label="حذف الوصفة" class="w-9 h-9 rounded-xl bg-cream-50 hover:bg-red-50 text-stone-400 hover:text-red-600 flex items-center justify-center transition">
+                                            <i class="fa-regular fa-trash-can text-sm"></i>
+                                        </button>
+                                    ` : ""}
+                                </div>
+                            </div>
+
+                            <!-- Title -->
+                            <h3 class="text-base sm:text-lg font-black text-stone-800 group-hover:text-terracotta-600 transition leading-snug mb-3">
+                                ${meal.title}
+                            </h3>
+
+                            <!-- Complete Meal Breakdown -->
+                            <div class="space-y-1.5 bg-cream-50/80 p-3 rounded-2xl border border-cream-200/80 text-xs font-tajawal">
+                                <div class="flex items-start gap-1.5">
+                                    <span class="font-extrabold text-terracotta-700 shrink-0">🍽️ الرئيسي:</span>
+                                    <span class="text-stone-700 font-bold">${meal.title}</span>
+                                </div>
+                                <div class="flex items-start gap-1.5">
+                                    <span class="font-extrabold text-olive-700 shrink-0">🍚 الجانبي:</span>
+                                    <span class="text-stone-700">${meal.sideDish}</span>
+                                </div>
+                                <div class="flex items-start gap-1.5">
+                                    <span class="font-extrabold text-stone-700 shrink-0">🥗 السلطة:</span>
+                                    <span class="text-stone-600">${meal.salad}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card Actions -->
+                        <div class="mt-4 pt-3 border-t border-cream-200 flex items-center justify-between gap-2" onclick="event.stopPropagation()">
+                            <button type="button" onclick="openMealModal(${meal.id})" class="flex-1 py-2.5 px-3 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-extrabold text-xs transition active:scale-95">
+                                الطريقة والبدائل
+                            </button>
+                            <button type="button" onclick="addMealToShopping(${meal.id})" title="أضيفي المكونات للسوق" aria-label="أضيفي المكونات للسوق" class="py-2.5 px-3 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs transition active:scale-95">
+                                <i class="fa-solid fa-cart-plus text-terracotta-600"></i>
+                            </button>
+                            <button type="button" onclick="openAssignDayModal(${meal.id})" title="أضيفي لجدول الأسبوع" aria-label="أضيفي لجدول الأسبوع" class="py-2.5 px-3 rounded-xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs transition active:scale-95">
+                                <i class="fa-regular fa-calendar-plus"></i>
+                            </button>
+                            <button type="button" onclick="shareMealWhatsApp(${meal.id})" title="مشاركة على واتساب" aria-label="مشاركة على واتساب" class="py-2.5 px-3 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#128C7E] font-bold text-xs transition active:scale-95">
+                                <i class="fa-brands fa-whatsapp text-sm"></i>
+                            </button>
+                        </div>
+                    </article>
+                `;
+            }).join("");
+
+            if (paginationContainer) {
+                if (state.visibleCount < totalMatched) {
+                    paginationContainer.classList.remove("hidden");
+                    const remaining = totalMatched - state.visibleCount;
+                    const nextBatch = Math.min(PAGE_SIZE, remaining);
+                    if (loadMoreText) loadMoreText.textContent = `عرض المزيد (+${nextBatch} وجبة)`;
+                    if (paginationProgress) {
+                        paginationProgress.textContent = `تم عرض ${state.visibleCount.toLocaleString("en-US")} من ${totalMatched.toLocaleString("en-US")} وجبة مطابقة`;
+                    }
+                } else {
+                    paginationContainer.classList.add("hidden");
+                }
+            }
+        }
+
+        function loadMoreMeals() {
+            state.visibleCount += PAGE_SIZE;
+            updateResultsCounter();
+            renderMealsGrid();
+        }
+
+        // =========================================================================
+        // 10. RANDOM ROULETTE SUGGESTION
+        // =========================================================================
+        function spinRandomMeal() {
+            const icon = document.getElementById("rouletteIcon");
+            const highlightBox = document.getElementById("rouletteHighlight");
+            const pool = state.filteredMeals.length > 0 ? state.filteredMeals : getAllMeals();
+            if (!pool.length) return;
+
+            if (icon) {
+                icon.classList.remove("animate-roulette");
+                void icon.offsetWidth;
+                icon.classList.add("animate-roulette");
+            }
+
+            const chosen = pool[Math.floor(Math.random() * pool.length)];
+
+            if (highlightBox) {
+                highlightBox.classList.remove("hidden");
+                highlightBox.innerHTML = `
+                    <div class="bg-white rounded-3xl p-5 sm:p-6 border-2 border-terracotta-400 shadow-xl card-animate">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                            <span class="px-3 py-1 rounded-full bg-saffron-400/25 text-stone-900 text-xs font-black">
+                                🎉 اقتراح النهاردة (#${chosen.id}) • ${chosen.category}
+                            </span>
+                            <span class="text-xs font-extrabold text-olive-700 bg-olive-50 px-3 py-1 rounded-full">
+                                ⏱️ ${chosen.prepTime} دقيقة
+                            </span>
+                        </div>
+                        <h3 class="text-xl sm:text-2xl font-black text-stone-800 mb-2 flex items-center gap-2">
+                            <span>${chosen.emoji}</span>
+                            <span>${chosen.title}</span>
+                        </h3>
+                        <p class="text-xs sm:text-sm text-stone-600 font-tajawal mb-4">
+                            <strong>السفرة الكاملة:</strong> ${chosen.title} + ${chosen.sideDish} + ${chosen.salad}
+                        </p>
+                        <div class="flex flex-wrap items-center gap-2.5">
+                            <button type="button" onclick="openMealModal(${chosen.id})" class="px-5 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-extrabold text-xs sm:text-sm transition active:scale-95">
+                                عرض الخطوات والبدائل
+                            </button>
+                            <button type="button" onclick="addMealToShopping(${chosen.id})" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs sm:text-sm transition active:scale-95">
+                                + أضيفي للسوق
+                            </button>
+                            <button type="button" onclick="openAssignDayModal(${chosen.id})" class="px-4 py-2.5 rounded-xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs sm:text-sm transition active:scale-95">
+                                📅 ثبّتي في الأسبوع
+                            </button>
+                            <button type="button" onclick="shareMealWhatsApp(${chosen.id})" class="px-4 py-2.5 rounded-xl bg-[#25D366]/15 hover:bg-[#25D366]/25 text-[#128C7E] font-bold text-xs sm:text-sm transition active:scale-95">
+                                <i class="fa-brands fa-whatsapp"></i> واتساب
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        // =========================================================================
+        // 11. MEAL DETAILS MODAL + KITCHEN TIMER + RATING + WHATSAPP SHARE
+        // =========================================================================
+        function formatTimerDisplay(totalSec) {
+            const safe = Math.max(0, Number(totalSec) || 0);
+            const mins = Math.floor(safe / 60);
+            const secs = safe % 60;
+            return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+        }
+
+        function stopKitchenTimer() {
+            if (timerState.intervalId) {
+                clearInterval(timerState.intervalId);
+                timerState.intervalId = null;
+            }
+            timerState.running = false;
+        }
+
+        function updateTimerDom() {
+            const display = document.getElementById("kitchenTimerDisplay");
+            const toggleBtn = document.getElementById("kitchenTimerToggleBtn");
+            if (display) display.textContent = formatTimerDisplay(timerState.remainingSeconds);
+            if (toggleBtn) {
+                toggleBtn.innerHTML = timerState.running
+                    ? `<i class="fa-solid fa-pause"></i> إيقاف مؤقت`
+                    : `<i class="fa-solid fa-play"></i> بدء المؤقت`;
+            }
+        }
+
+        function setKitchenTimerMinutes(mins) {
+            stopKitchenTimer();
+            const safeMins = Math.min(180, Math.max(1, Number(mins) || 15));
+            timerState.totalSeconds = safeMins * 60;
+            timerState.remainingSeconds = safeMins * 60;
+            updateTimerDom();
+        }
+
+        function toggleKitchenTimer() {
+            if (timerState.running) {
+                stopKitchenTimer();
+                updateTimerDom();
+                return;
+            }
+
+            if (timerState.remainingSeconds <= 0) {
+                timerState.remainingSeconds = timerState.totalSeconds || 15 * 60;
+            }
+
+            timerState.running = true;
+            updateTimerDom();
+
+            timerState.intervalId = setInterval(() => {
+                if (timerState.remainingSeconds > 0) {
+                    timerState.remainingSeconds -= 1;
+                    updateTimerDom();
+                } else {
+                    stopKitchenTimer();
+                    updateTimerDom();
+                    playTimerBeep();
+                    showToast("⏰ انتهى وقت المؤقت! تفقدي الأكلة في المطبخ", "info");
+                }
+            }, 1000);
+        }
+
+        function resetKitchenTimer() {
+            stopKitchenTimer();
+            timerState.remainingSeconds = timerState.totalSeconds || 15 * 60;
+            updateTimerDom();
+        }
+
+        function updateModalFavButton(mealId) {
+            const btn = document.getElementById("modalFavBtn");
+            if (!btn) return;
+            const fav = isFavorite(mealId);
+            btn.className = `w-9 h-9 rounded-full ${fav ? "bg-rose-500 text-white" : "bg-white/20 hover:bg-white/30 text-white"} flex items-center justify-center transition`;
+            btn.innerHTML = `<i class="${fav ? "fa-solid" : "fa-regular"} fa-heart text-base"></i>`;
+            btn.onclick = () => toggleFavorite(mealId);
+        }
+
+        function openMealModal(mealId, recordHistory = true) {
+            const meal = getMealById(mealId);
+            if (!meal) return;
+
+            state.currentModalMealId = meal.id;
+            if (recordHistory) {
+                addToRecentHistory(meal.id);
+            }
+
+            if (!timerState.running && timerState.remainingSeconds === timerState.totalSeconds) {
+                const defaultMins = meal.prepTime || 20;
+                timerState.totalSeconds = defaultMins * 60;
+                timerState.remainingSeconds = defaultMins * 60;
+            }
+
+            const modal = document.getElementById("mealModal");
+            const tagsEl = document.getElementById("modalTags");
+            const titleEl = document.getElementById("modalTitle");
+            const subtitleEl = document.getElementById("modalSubtitle");
+            const bodyEl = document.getElementById("modalBody");
+            const footerEl = document.getElementById("modalFooter");
+
+            updateModalFavButton(meal.id);
+
+            if (tagsEl) {
+                const moodBadges = (meal.moods || []).map(m => `<span class="px-2.5 py-0.5 rounded-full bg-white/20 text-white text-xs font-bold">${m}</span>`).join("");
+                tagsEl.innerHTML = `
+                    <span class="px-2.5 py-0.5 rounded-full bg-white text-terracotta-700 text-xs font-black">#${meal.id}</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-white/20 text-white text-xs font-bold">${meal.category}</span>
+                    ${moodBadges}
+                `;
+            }
+
+            if (titleEl) titleEl.textContent = `${meal.emoji} ${meal.title}`;
+            if (subtitleEl) {
+                subtitleEl.textContent = `⏱️ وقت التحضير: ${meal.prepTime} دقيقة • 👨‍👩‍👧‍👦 الكميات محسوبة لـ ${state.familySize} ${state.familySize === 1 ? "فرد" : "أفراد"}`;
+            }
+
+            const currentRating = state.ratings[meal.id] || 0;
+            const starsHtml = [1, 2, 3, 4, 5].map(star => `
+                <button type="button" onclick="setMealRating(${meal.id}, ${star})" aria-label="تقييم ${star} نجوم" class="text-xl transition transform hover:scale-110 ${star <= currentRating ? "text-saffron-400" : "text-stone-300"}">
+                    <i class="fa-solid fa-star"></i>
+                </button>
+            `).join("");
+
+            const scaledIngredients = (meal.ingredients || []).map(scaleIngredientText);
+
+            if (bodyEl) {
+                bodyEl.innerHTML = `
+                    <!-- Full Table Breakdown -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 bg-white p-3.5 rounded-2xl border border-cream-200 text-xs">
+                        <div class="p-2.5 rounded-xl bg-cream-50">
+                            <div class="font-extrabold text-terracotta-700 mb-0.5">🍽️ الطبق الرئيسي</div>
+                            <div class="font-bold text-stone-800">${meal.title}</div>
+                        </div>
+                        <div class="p-2.5 rounded-xl bg-cream-50">
+                            <div class="font-extrabold text-olive-700 mb-0.5">🍚 الصنف الجانبي</div>
+                            <div class="font-bold text-stone-800">${meal.sideDish}</div>
+                        </div>
+                        <div class="p-2.5 rounded-xl bg-cream-50">
+                            <div class="font-extrabold text-stone-700 mb-0.5">🥗 السلطة</div>
+                            <div class="font-bold text-stone-800">${meal.salad}</div>
+                        </div>
+                    </div>
+
+                    <!-- Rating Box -->
+                    <div class="bg-white p-3.5 rounded-2xl border border-cream-200 flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-xs sm:text-sm font-extrabold text-stone-800">⭐ تقييمك للوجبة:</span>
+                        <div class="flex items-center gap-1" dir="ltr">${starsHtml}</div>
+                    </div>
+
+                    <!-- Built-in Kitchen Timer -->
+                    <div class="bg-stone-900 text-white p-4 rounded-2xl space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs sm:text-sm font-extrabold flex items-center gap-2">
+                                <span>⏱️</span>
+                                <span>مؤقت المطبخ المدمج</span>
+                            </span>
+                            <span id="kitchenTimerDisplay" class="font-mono text-2xl sm:text-3xl font-black text-saffron-400 tracking-wider">
+                                ${formatTimerDisplay(timerState.remainingSeconds)}
+                            </span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <button type="button" id="kitchenTimerToggleBtn" onclick="toggleKitchenTimer()" class="px-4 py-2 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-extrabold text-xs flex items-center gap-1.5 transition active:scale-95">
+                                <i class="fa-solid ${timerState.running ? "fa-pause" : "fa-play"}"></i>
+                                <span>${timerState.running ? "إيقاف مؤقت" : "بدء المؤقت"}</span>
+                            </button>
+                            <button type="button" onclick="resetKitchenTimer()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs transition">
+                                إعادة ضبط
+                            </button>
+                            <button type="button" onclick="setKitchenTimerMinutes(10)" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold">10 د</button>
+                            <button type="button" onclick="setKitchenTimerMinutes(20)" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold">20 د</button>
+                            <button type="button" onclick="setKitchenTimerMinutes(30)" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold">30 د</button>
+                            <button type="button" onclick="setKitchenTimerMinutes(45)" class="px-2.5 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold">45 د</button>
+                        </div>
+                    </div>
+
+                    <!-- Ingredients -->
+                    <div>
+                        <h4 class="text-sm sm:text-base font-black text-stone-800 mb-2.5 flex items-center gap-2">
+                            <span>🛒</span>
+                            <span>المكونات (لـ ${state.familySize} ${state.familySize === 1 ? "فرد" : "أفراد"}):</span>
+                        </h4>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                            ${scaledIngredients.map(ing => `
+                                <li class="flex items-center gap-2 bg-white px-3.5 py-2.5 rounded-xl border border-cream-200 text-xs sm:text-sm font-bold text-stone-700">
+                                    <span class="w-2 h-2 rounded-full bg-terracotta-500 shrink-0"></span>
+                                    <span>${ing}</span>
+                                </li>
+                            `).join("")}
+                        </ul>
+                    </div>
+
+                    <!-- Preparation Steps -->
+                    <div>
+                        <h4 class="text-sm sm:text-base font-black text-stone-800 mb-2.5 flex items-center gap-2">
+                            <span>👩‍🍳</span>
+                            <span>خطوات التحضير المختصرة:</span>
+                        </h4>
+                        <ol class="space-y-2.5">
+                            ${(meal.steps || []).map((step, idx) => `
+                                <li class="flex items-start gap-3 bg-white p-3.5 rounded-2xl border border-cream-200 text-xs sm:text-sm font-tajawal text-stone-700 leading-relaxed">
+                                    <span class="w-6 h-6 rounded-full bg-olive-600 text-white text-xs font-black flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
+                                    <span>${step}</span>
+                                </li>
+                            `).join("")}
+                        </ol>
+                    </div>
+
+                    <!-- Smart Substitutes -->
+                    <div class="bg-saffron-400/15 border border-saffron-500/35 rounded-2xl p-4">
+                        <h4 class="text-sm font-black text-stone-900 mb-2 flex items-center gap-2">
+                            <span>💡</span>
+                            <span>بدائل ذكية لو مكون ناقص عندك:</span>
+                        </h4>
+                        <ul class="space-y-1.5 text-xs sm:text-sm font-tajawal text-stone-800">
+                            ${(meal.substitutes || []).map(sub => `
+                                <li class="flex items-start gap-2">
+                                    <span class="text-terracotta-600 font-black">•</span>
+                                    <span>${sub}</span>
+                                </li>
+                            `).join("")}
+                        </ul>
+                    </div>
+                `;
+            }
+
+            if (footerEl) {
+                footerEl.innerHTML = `
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button type="button" onclick="addMealToShopping(${meal.id})" class="px-4 py-2.5 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white font-extrabold text-xs sm:text-sm transition active:scale-95">
+                            + أضيفي المكونات للسوق
+                        </button>
+                        <button type="button" onclick="openAssignDayModal(${meal.id})" class="px-4 py-2.5 rounded-xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs sm:text-sm transition active:scale-95">
+                            📅 أضيفي لجدول الأسبوع
+                        </button>
+                        <button type="button" onclick="shareMealWhatsApp(${meal.id})" class="px-4 py-2.5 rounded-xl bg-[#25D366] hover:bg-[#1EBE5D] text-white font-extrabold text-xs sm:text-sm flex items-center gap-1.5 transition active:scale-95">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span>مشاركة واتساب</span>
+                        </button>
+                    </div>
+                    <button type="button" onclick="closeModal('mealModal')" class="px-4 py-2.5 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-700 font-bold text-xs sm:text-sm transition">
+                        إغلاق
+                    </button>
+                `;
+            }
+
+            if (modal) {
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+            }
+        }
+
+        function shareMealWhatsApp(mealId) {
+            const meal = getMealById(mealId);
+            if (!meal) return;
+
+            const scaledIngs = (meal.ingredients || []).map(scaleIngredientText);
+            const lines = [
+                `🍽️ *${meal.title}* (#${meal.id})`,
+                `📂 القسم: ${meal.category} | ⏱️ الوقت: ${meal.prepTime} دقيقة | 👨‍👩‍👧‍👦 لـ ${state.familySize} أفراد`,
+                `🍚 الجانبي: ${meal.sideDish}`,
+                `🥗 السلطة: ${meal.salad}`,
+                "",
+                "🛒 *المكونات:*",
+                ...scaledIngs.map(i => `• ${i}`),
+                "",
+                "👩‍🍳 *خطوات التحضير:*",
+                ...(meal.steps || []).map((s, idx) => `${idx + 1}. ${s}`),
+                "",
+                "من تطبيق *مطبخنا اليومي* ✨"
+            ];
+
+            const text = lines.join("\n");
+            copyTextToClipboard(text, false);
+            const waUrl = `https://wa.me/?text=${encodeURIComponent(text)}`;
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+            showToast("تم تجهيز الوجبة وفتح واتساب (مع نسخ النص تلقائياً) 📲");
+        }
+
+        // =========================================================================
+        // 12. ADD & DELETE CUSTOM RECIPES ("أضف وصفتك الخاصة ✍️")
+        // =========================================================================
+        function openAddRecipeModal() {
+            const modal = document.getElementById("addRecipeModal");
+            if (modal) {
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+            }
+        }
+
+        function saveCustomRecipe(event) {
+            event.preventDefault();
+
+            const titleInput = document.getElementById("customRecipeTitle");
+            const catInput = document.getElementById("customRecipeCategory");
+            const timeInput = document.getElementById("customRecipeTime");
+            const sideInput = document.getElementById("customRecipeSide");
+            const saladInput = document.getElementById("customRecipeSalad");
+            const ingInput = document.getElementById("customRecipeIngredients");
+            const stepsInput = document.getElementById("customRecipeSteps");
+
+            const title = (titleInput?.value || "").trim();
+            if (!title) {
+                showToast("من فضلك اكتبي اسم الأكلة أولاً", "error");
+                return;
+            }
+
+            const ingredients = (ingInput?.value || "")
+                .split(/[\n،,]+/)
+                .map(s => s.trim())
+                .filter(Boolean);
+
+            const steps = (stepsInput?.value || "")
+                .split(/\n+/)
+                .map(s => s.trim())
+                .filter(Boolean);
+
+            const category = catInput?.value || "فراخ";
+            const prepTime = Math.max(5, parseInt(timeInput?.value, 10) || 30);
+            const sideDish = (sideInput?.value || "").trim() || (SIDE_DISHES[category]?.[0] || "أرز بالشعرية مفلفل");
+            const salad = (saladInput?.value || "").trim() || (SALAD_OPTIONS[category]?.[0] || "سلطة بلدي بالليمون والكمون");
+
+            const maxExistingId = Math.max(
+                1000,
+                ...state.customRecipes.map(r => Number(r.id) || 1000)
+            );
+
+            const newRecipe = {
+                id: maxExistingId + 1,
+                title,
+                emoji: "👩‍🍳",
+                category,
+                styleBadge: "وصفة من إضافتك",
+                moods: prepTime <= 20 ? ["سريع 20 دقيقة", "أكلة بيتي وعزومات"] : ["أكلة بيتي وعزومات"],
+                prepTime,
+                sideDish,
+                salad,
+                ingredients: ingredients.length ? ingredients : ["مكونات حسب الرغبة"],
+                steps: steps.length ? steps : ["تُحضّر وتُطهى حسب الطريقة المعتادة."],
+                substitutes: ["يمكن تعديل المكونات أو البهارات حسب المتاح في مطبخك."],
+                isCustom: true
+            };
+
+            state.customRecipes.unshift(newRecipe);
+            SafeStorage.set(STORAGE_KEYS.customRecipes, state.customRecipes);
+
+            if (titleInput) titleInput.value = "";
+            if (ingInput) ingInput.value = "";
+            if (stepsInput) stepsInput.value = "";
+            if (sideInput) sideInput.value = "";
+            if (saladInput) saladInput.value = "";
+
+            closeModal("addRecipeModal");
+            applyFilters(true);
+            showToast(`تم حفظ وصفة "${title}" وإضافتها للمكتبة بنجاح ✍️`);
+        }
+
+        function deleteCustomRecipe(mealId, event = null) {
+            if (event) event.stopPropagation();
+            const numId = Number(mealId);
+            state.customRecipes = state.customRecipes.filter(r => r.id !== numId);
+            SafeStorage.set(STORAGE_KEYS.customRecipes, state.customRecipes);
+            applyFilters(false);
+            showToast("تم حذف الوصفة المخصصة", "info");
+        }
+
+        function closeModal(modalId) {
+            if (modalId === "mealModal") {
+                stopKitchenTimer();
+                state.currentModalMealId = null;
+            }
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+            }
+        }
+
+        function handleBackdropClose(event, modalId) {
+            if (event.target && event.target.id === modalId) {
+                closeModal(modalId);
+            }
+        }
+
+        // =========================================================================
+        // 13. WEEKLY MEAL PLANNER
+        // =========================================================================
+        function openAssignDayModal(mealId) {
+            const meal = getMealById(mealId);
+            if (!meal) return;
+
+            state.mealToAssignId = meal.id;
+            const nameEl = document.getElementById("assignMealName");
+            const listEl = document.getElementById("dayButtonsList");
+
+            if (nameEl) nameEl.textContent = `${meal.emoji} ${meal.title} (#${meal.id})`;
+            if (listEl) {
+                listEl.innerHTML = WEEK_DAYS.map(day => {
+                    const currentMeal = state.weekPlan[day];
+                    return `
+                        <button type="button" onclick="assignMealToDay('${day}')" class="p-3 rounded-2xl border border-cream-300 hover:border-olive-600 bg-cream-50 hover:bg-olive-50 text-right transition active:scale-95">
+                            <div class="font-black text-sm text-stone-800">${day}</div>
+                            <div class="text-[11px] text-stone-500 truncate mt-0.5">${currentMeal ? `الحالي: ${currentMeal.title}` : "متاح للتثبيت"}</div>
+                        </button>
+                    `;
+                }).join("");
+            }
+
+            const modal = document.getElementById("dayAssignModal");
+            if (modal) {
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+            }
+        }
+
+        function assignMealToDay(day) {
+            const meal = getMealById(state.mealToAssignId);
+            if (!meal) return;
+
+            state.weekPlan[day] = {
+                id: meal.id,
+                title: meal.title,
+                emoji: meal.emoji,
+                category: meal.category,
+                prepTime: meal.prepTime
+            };
+
+            SafeStorage.set(STORAGE_KEYS.week, state.weekPlan);
+            updateBadges();
+            renderWeekGrid();
+            closeModal("dayAssignModal");
+            showToast(`تم تثبيت "${meal.title}" ليوم ${day} 📅`);
+        }
+
+        function removeMealFromDay(day) {
+            state.weekPlan[day] = null;
+            SafeStorage.set(STORAGE_KEYS.week, state.weekPlan);
+            updateBadges();
+            renderWeekGrid();
+            showToast(`تم تفريغ يوم ${day}`, "info");
+        }
+
+        function autoFillWeek(navigateToPlanner = false) {
+            const categories = ["فراخ", "الأكل الحرش", "لحمة", "السلطات والمقبلات", "سمك وبحريات", "مكرونات ومعجنات", "وجبات الإطعام"];
+            const usedIds = new Set();
+            const allMeals = getAllMeals();
+
+            WEEK_DAYS.forEach((day, idx) => {
+                const targetCat = categories[idx % categories.length];
+                const candidates = allMeals.filter(m => m.category === targetCat && !usedIds.has(m.id));
+                const pool = candidates.length > 0 ? candidates : allMeals.filter(m => !usedIds.has(m.id));
+                const pick = pool[Math.floor(Math.random() * pool.length)] || allMeals[0];
+
+                if (pick) {
+                    usedIds.add(pick.id);
+                    state.weekPlan[day] = {
+                        id: pick.id,
+                        title: pick.title,
+                        emoji: pick.emoji,
+                        category: pick.category,
+                        prepTime: pick.prepTime
+                    };
+                }
+            });
+
+            SafeStorage.set(STORAGE_KEYS.week, state.weekPlan);
+            updateBadges();
+            renderWeekGrid();
+            showToast("تم توزيع جدول الأسبوع بالكامل بـ 7 وجبات متنوعة ✨");
+
+            if (navigateToPlanner) {
+                switchTab("planner");
+            }
+        }
+
+        function clearWeekPlan() {
+            WEEK_DAYS.forEach(day => {
+                state.weekPlan[day] = null;
+            });
+            SafeStorage.set(STORAGE_KEYS.week, state.weekPlan);
+            updateBadges();
+            renderWeekGrid();
+            showToast("تم مسح جدول الأسبوع", "info");
+        }
+
+        function addWholeWeekToShopping() {
+            let addedCount = 0;
+            WEEK_DAYS.forEach(day => {
+                const item = state.weekPlan[day];
+                if (item) {
+                    const fullMeal = getMealById(item.id);
+                    if (fullMeal && Array.isArray(fullMeal.ingredients)) {
+                        fullMeal.ingredients.forEach(ing => {
+                            const scaled = scaleIngredientText(ing);
+                            const exists = state.shoppingList.some(s => normalizeArabic(s.text) === normalizeArabic(scaled));
+                            if (!exists) {
+                                state.shoppingList.push({
+                                    id: `wk-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+                                    text: scaled,
+                                    checked: false
+                                });
+                                addedCount++;
+                            }
+                        });
+                    }
+                }
+            });
+
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            updateBadges();
+            renderShoppingList();
+            showToast(addedCount > 0 ? `تمت إضافة ${addedCount} مكون من جدول الأسبوع للسوق 🛒` : "مكونات الأسبوع موجودة بالفعل في قائمة السوق", "info");
+        }
+
+        function renderWeekGrid() {
+            const grid = document.getElementById("weekGrid");
+            if (!grid) return;
+
+            grid.innerHTML = WEEK_DAYS.map(day => {
+                const meal = state.weekPlan[day];
+                if (!meal) {
+                    return `
+                        <div class="bg-white/80 rounded-2xl p-4 border-2 border-dashed border-olive-300 flex flex-col justify-between min-h-[175px]">
+                            <div>
+                                <div class="text-sm font-black text-olive-700 mb-2">${day}</div>
+                                <p class="text-xs text-stone-400 font-tajawal">لم يتم تحديد وجبة لهذا اليوم بعد.</p>
+                            </div>
+                            <button type="button" onclick="switchTab('discover')" class="mt-4 w-full py-2 rounded-xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs transition">
+                                + اختاري أكلة
+                            </button>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <div class="bg-white rounded-2xl p-4 border border-olive-200 shadow-2xs flex flex-col justify-between min-h-[175px] card-animate">
+                        <div>
+                            <div class="flex items-center justify-between gap-1 mb-2">
+                                <span class="text-xs font-black px-2.5 py-0.5 rounded-full bg-olive-600 text-white">${day}</span>
+                                <button type="button" onclick="removeMealFromDay('${day}')" title="إزالة اليوم" aria-label="إزالة اليوم" class="text-stone-400 hover:text-red-500 text-xs transition">
+                                    <i class="fa-solid fa-trash-can"></i>
+                                </button>
+                            </div>
+                            <div class="text-2xl mb-1">${meal.emoji}</div>
+                            <h4 onclick="openMealModal(${meal.id})" class="text-sm font-black text-stone-800 hover:text-terracotta-600 cursor-pointer leading-snug">
+                                ${meal.title}
+                            </h4>
+                            <p class="text-[11px] text-stone-500 mt-1">${meal.category} • ${meal.prepTime} د</p>
+                        </div>
+                        <button type="button" onclick="openMealModal(${meal.id})" class="mt-3 w-full py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs transition">
+                            عرض التفاصيل
+                        </button>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        // =========================================================================
+        // 14. SHOPPING LIST & WHATSAPP EXPORT
+        // =========================================================================
+        function addMealToShopping(mealId) {
+            const meal = getMealById(mealId);
+            if (!meal) return;
+
+            let added = 0;
+            const rawItems = [...(meal.ingredients || []).map(scaleIngredientText), meal.sideDish, meal.salad];
+            rawItems.forEach(rawText => {
+                const cleanText = String(rawText || "").trim();
+                if (!cleanText) return;
+                const alreadyExists = state.shoppingList.some(item => normalizeArabic(item.text) === normalizeArabic(cleanText));
+                if (!alreadyExists) {
+                    state.shoppingList.push({
+                        id: `item-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+                        text: cleanText,
+                        checked: false
+                    });
+                    added++;
+                }
+            });
+
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            updateBadges();
+            renderShoppingList();
+
+            if (added > 0) {
+                showToast(`تمت إضافة ${added} طلب من "${meal.title}" لقائمة السوق 🛒`);
+            } else {
+                showToast("مكونات هذه الوجبة مضافة بالفعل في قائمة السوق", "info");
+            }
+        }
+
+        function addCustomShoppingItem(event) {
+            event.preventDefault();
+            const input = document.getElementById("customItemInput");
+            if (!input) return;
+
+            const text = input.value.trim();
+            if (!text) return;
+
+            state.shoppingList.unshift({
+                id: `custom-${Date.now()}`,
+                text,
+                checked: false
+            });
+
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            input.value = "";
+            updateBadges();
+            renderShoppingList();
+            showToast("تمت إضافة الطلب إلى قائمة السوق");
+        }
+
+        function toggleShoppingItem(id) {
+            const item = state.shoppingList.find(i => i.id === id);
+            if (!item) return;
+            item.checked = !item.checked;
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            updateBadges();
+            renderShoppingList();
+        }
+
+        function deleteShoppingItem(id) {
+            state.shoppingList = state.shoppingList.filter(i => i.id !== id);
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            updateBadges();
+            renderShoppingList();
+        }
+
+        function clearCheckedItems() {
+            state.shoppingList = state.shoppingList.filter(i => !i.checked);
+            SafeStorage.set(STORAGE_KEYS.shopping, state.shoppingList);
+            updateBadges();
+            renderShoppingList();
+            showToast("تم حذف الأصناف التي تم شراؤها", "info");
+        }
+
+        function clearAllShoppingItems() {
+            state.shoppingList = [];
+            SafeStorage.set(STORAGE_KEYS.shopping, []);
+            updateBadges();
+            renderShoppingList();
+            showToast("تم تفريغ قائمة السوق", "info");
+        }
+
+        function renderShoppingList() {
+            const container = document.getElementById("shoppingListContainer");
+            const summary = document.getElementById("shoppingSummaryText");
+            if (!container) return;
+
+            if (state.shoppingList.length === 0) {
+                container.innerHTML = `
+                    <div class="text-center py-10 text-stone-400">
+                        <div class="text-4xl mb-2">🛒</div>
+                        <p class="font-bold text-sm text-stone-600">قائمة السوق فاضية حالياً</p>
+                        <p class="text-xs mt-1">أضيفي مكونات أي أكلة من المكتبة أو اكتبي طلباتك اليدوية بالأعلى.</p>
+                    </div>
+                `;
+                if (summary) summary.textContent = "0 صنف في القائمة";
+                return;
+            }
+
+            container.innerHTML = state.shoppingList.map(item => `
+                <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border ${item.checked ? "bg-olive-50/70 border-olive-200" : "bg-cream-50/70 border-cream-200"} transition">
+                    <label class="flex items-center gap-3 cursor-pointer flex-1 select-none">
+                        <input type="checkbox" ${item.checked ? "checked" : ""} onchange="toggleShoppingItem('${item.id}')" class="w-5 h-5 rounded-lg accent-olive-600 cursor-pointer">
+                        <span class="text-sm font-bold ${item.checked ? "line-through text-stone-400" : "text-stone-800"}">${item.text}</span>
+                    </label>
+                    <button type="button" onclick="deleteShoppingItem('${item.id}')" aria-label="حذف الصنف" class="text-stone-400 hover:text-red-500 p-1.5 transition">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            `).join("");
+
+            const remaining = state.shoppingList.filter(i => !i.checked).length;
+            if (summary) {
+                summary.textContent = `${state.shoppingList.length} صنف إجمالي • ${remaining} متبقي للشراء (لـ ${state.familySize} أفراد)`;
+            }
+        }
+
+        function copyTextToClipboard(text, showNotification = true) {
+            let copied = false;
+            try {
+                const textArea = document.createElement("textarea");
+                textArea.value = text;
+                textArea.setAttribute("readonly", "");
+                textArea.style.position = "fixed";
+                textArea.style.top = "-1000px";
+                textArea.style.left = "-1000px";
+                document.body.appendChild(textArea);
+                textArea.focus();
+                textArea.select();
+                textArea.setSelectionRange(0, textArea.value.length);
+                copied = document.execCommand("copy");
+                document.body.removeChild(textArea);
+            } catch (e) {
+                copied = false;
+            }
+
+            if (copied && showNotification) {
+                showToast("تم نسخ قائمة السوق للواتساب بنجاح! جاهزة للصق 📋💚");
+            } else if (!copied && showNotification) {
+                showToast("تعذر النسخ التلقائي، يمكنك تحديد النص ونسخه يدوياً", "error");
+            }
+            return copied;
+        }
+
+        function copyShoppingListForWhatsApp() {
+            const pendingItems = state.shoppingList.filter(i => !i.checked);
+            const targetList = pendingItems.length > 0 ? pendingItems : state.shoppingList;
+
+            if (targetList.length === 0) {
+                showToast("قائمة السوق فارغة! أضيفي أصنافاً أولاً", "error");
+                return;
+            }
+
+            const lines = [
+                `🛒 *قائمة طلبات السوق — مطبخنا اليومي* (لـ ${state.familySize} أفراد):`,
+                "",
+                ...targetList.map(item => `▫️ ${item.text}`),
+                "",
+                "بالهنا والشفا مقدماً ✨"
+            ];
+
+            copyTextToClipboard(lines.join("\n"), true);
+        }
+
+        // =========================================================================
+        // 15. TAB NAVIGATION & BADGES
+        // =========================================================================
+        function switchTab(tabName) {
+            state.activeTab = tabName;
+
+            const views = {
+                discover: document.getElementById("view-discover"),
+                planner: document.getElementById("view-planner"),
+                shopping: document.getElementById("view-shopping")
+            };
+
+            Object.entries(views).forEach(([key, el]) => {
+                if (!el) return;
+                if (key === tabName) {
+                    el.classList.remove("hidden");
+                } else {
+                    el.classList.add("hidden");
+                }
+            });
+
+            const btnDiscover = document.getElementById("tabBtn-discover");
+            const btnPlanner = document.getElementById("tabBtn-planner");
+            const btnShopping = document.getElementById("tabBtn-shopping");
+
+            if (btnDiscover) {
+                btnDiscover.className = tabName === "discover"
+                    ? "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-terracotta-500 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95"
+                    : "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs sm:text-sm border border-cream-300 transition active:scale-95";
+            }
+
+            if (btnPlanner) {
+                btnPlanner.className = tabName === "planner"
+                    ? "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-olive-600 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95"
+                    : "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-olive-50 hover:bg-olive-100 text-olive-700 font-bold text-xs sm:text-sm border border-olive-200 transition active:scale-95";
+            }
+
+            if (btnShopping) {
+                btnShopping.className = tabName === "shopping"
+                    ? "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-terracotta-600 text-white font-bold text-xs sm:text-sm shadow-sm transition active:scale-95"
+                    : "flex items-center gap-1.5 px-3 sm:px-3.5 py-2.5 rounded-2xl bg-cream-100 hover:bg-cream-200 text-stone-800 font-bold text-xs sm:text-sm border border-cream-300 transition active:scale-95";
+            }
+
+            if (tabName === "planner") renderWeekGrid();
+            if (tabName === "shopping") renderShoppingList();
+        }
+
+        function updateBadges() {
+            const cartBadge = document.getElementById("cartBadge");
+            const plannerBadge = document.getElementById("plannerBadge");
+
+            if (cartBadge) {
+                const remainingCount = state.shoppingList.filter(i => !i.checked).length;
+                cartBadge.textContent = String(remainingCount);
+            }
+
+            if (plannerBadge) {
+                const plannedDays = WEEK_DAYS.filter(d => Boolean(state.weekPlan[d])).length;
+                plannerBadge.textContent = `${plannedDays}/7`;
+            }
+        }
+
+        // =========================================================================
+        // 16. INITIALIZATION
+        // =========================================================================
+        function initApp() {
+            applyDarkMode();
+            updateFamilyUI();
+            renderRecentHistory();
+            applyFilters(true);
+            renderWeekGrid();
+            renderShoppingList();
+            updateBadges();
+        }
+
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", initApp);
+        } else {
+            initApp();
+        }
+    </script>
+</body>
+</html>
